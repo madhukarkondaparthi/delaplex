@@ -1,0 +1,1337 @@
+{
+  "_about": "Source and licence of every image the website uses, shown in the CMS under Library > Image sources. Status: ok = licensed, migrated = carried over from the previous delaplex.com, confirm = source still to be confirmed, retired = replaced and not used. 'files' entries match one file; 'rules' match by file-name pattern (first match wins). Images uploaded in the CMS that match nothing are listed as 'No licence record'.",
+  "files": {
+    "stock-ai-analytics.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Luke Chesser",
+      "url": "https://unsplash.com/photos/graphs-of-performance-analytics-on-a-laptop-screen-JKUTrJ4vK00",
+      "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Analytics dashboard on a laptop. Replaces design-draft image a1."
+    },
+    "stock-warehouse-tablet.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Centre for Ageing Better",
+      "url": "https://unsplash.com/photos/women-walking-through-warehouse-aisle-ZlOlRnWk8zU",
+      "imageUrl": "https://images.unsplash.com/photo-1664382953403-fc1ac77073a0",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Two colleagues in a warehouse aisle. Replaces design-draft image a2."
+    },
+    "stock-robotics.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Homa Appliances",
+      "url": "https://unsplash.com/photos/blue-industrial-robot-arm-in-factory-sz1CHL7Pky0",
+      "imageUrl": "https://images.unsplash.com/photo-1716191299980-a6e8827ba10b",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Industrial robot arms. Replaces design-draft image a3."
+    },
+    "stock-barcode-scan.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Bluestonex",
+      "url": "https://unsplash.com/photos/person-wearing-a-wearable-device-on-arm-H8h7OzkV7cY",
+      "imageUrl": "https://images.unsplash.com/photo-1758542113402-b46079642dc9",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Wearable warehouse scanner. Replaces design-draft image a6."
+    },
+    "stock-retail-shelf.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Franki Chamaki",
+      "url": "https://unsplash.com/photos/green-and-red-labeled-plastic-pack-ZLaxv6iiLcI",
+      "imageUrl": "https://images.unsplash.com/photo-1604719312497-c6fc196f51ec",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Supermarket aisle. Replaces design-draft image a7."
+    },
+    "stock-empty-shelves.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Richard Burlton",
+      "url": "https://unsplash.com/photos/people-in-a-stadium-during-daytime-7n6hNFagvhg",
+      "imageUrl": "https://images.unsplash.com/photo-1584232523106-a3c521f24c3a",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Empty store shelves (stock-out). Replaces design-draft image a8."
+    },
+    "stock-software-testing.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Daniil Komov",
+      "url": "https://unsplash.com/photos/laptop-screen-displaying-lines-of-code-with-glasses-QkYZsgJt9Rg",
+      "imageUrl": "https://images.unsplash.com/photo-1763568258338-94886e7533ab",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Code on a laptop screen. Replaces design-draft image a9."
+    },
+    "stock-team-meeting.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Mapbox",
+      "url": "https://unsplash.com/photos/four-people-all-on-laptops-two-men-and-two-women-listen-to-person-talking-in-a-board-meeting-ZT5v0puBjZI",
+      "imageUrl": "https://images.unsplash.com/photo-1622675363311-3e1904dc1885",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Team meeting. Replaces design-draft image about.jpg. Not Delaplex staff: don't caption it as such."
+    },
+    "stock-case-studies.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Vitaly Gariev",
+      "url": "https://unsplash.com/photos/four-professionals-in-a-business-meeting-around-a-table-_BHlEskTT4c",
+      "imageUrl": "https://images.unsplash.com/photo-1758518729685-f88df7890776",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Business meeting. Replaces design-draft image hero-case-studies.jpg. Not Delaplex clients: don't caption it as such."
+    },
+    "stock-warehouse-robots.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Hyundai Motor Group",
+      "url": "https://unsplash.com/photos/a-large-room-filled-with-lots-of-shelves-isO_JcRYYeU",
+      "imageUrl": "https://images.unsplash.com/photo-1701313056413-0915e1adf204",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Mobile robots moving shelving units in a warehouse. Replaces ins-7-ways-ai-powered-rpa-tools-impact-logistics-industry-processes-2.jpg, which looked AI-generated."
+    },
+    "stock-self-checkout.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Zack Yeo",
+      "url": "https://unsplash.com/photos/a-person-standing-in-a-room-with-computers-and-other-equipment-K5f-v0FFPCs",
+      "imageUrl": "https://images.unsplash.com/photo-1668396292026-4ff360c16355",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Self-checkout area in a store. Replaces ins-ai-in-retail-transforming-shopping-experiences-and-operational-1.png, which looked AI-generated."
+    },
+    "stock-shopping-bags.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Iuliia Pilipeichenko",
+      "url": "https://unsplash.com/photos/hand-holding-colorful-shopping-bags-against-a-light-background-uaWMyAIpF2g",
+      "imageUrl": "https://images.unsplash.com/photo-1760565030346-4b947220fe3a",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Shopping bags. Replaces ins-ai-in-retail-transforming-shopping-experiences-and-operational-2.png, which looked AI-generated."
+    },
+    "stock-warehouse-amr.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Homa Appliances",
+      "url": "https://unsplash.com/photos/an-orange-and-black-vehicle-in-a-garage-nGhInlMrSWs",
+      "imageUrl": "https://images.unsplash.com/photo-1716191300006-ea66bf47e2b9",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Autonomous mobile robot on a warehouse floor. Replaces ins-art-connected-warehouse.jpg, which looked AI-generated."
+    },
+    "stock-operations-team.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "ThisisEngineering",
+      "url": "https://unsplash.com/photos/man-in-maroon-long-sleeve-shirt-holding-a-book-lr5RHwBmrbs",
+      "imageUrl": "https://images.unsplash.com/photo-1581093805071-a04e696db334",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Engineers reviewing data at a workstation. Replaces ins-art-connected-warehouse-1.jpg, which looked AI-generated."
+    },
+    "stock-distribution-center.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "ADAIR DOS SANTOS",
+      "url": "https://unsplash.com/photos/a-large-warehouse-interior-filled-with-shelves-of-packaged-goods-NDPnodOfTOI",
+      "imageUrl": "https://images.unsplash.com/photo-1785332976732-df01aa7b2fc2",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Distribution center with racks of packaged goods. Replaces ins-art-modern-dc.jpg, which looked AI-generated."
+    },
+    "stock-developer-desk.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Christopher Gower",
+      "url": "https://unsplash.com/photos/a-macbook-with-lines-of-code-on-its-screen-on-a-busy-desk-m_HRfLhgABo",
+      "imageUrl": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Code on a laptop at a developer's desk. Replaces ins-art-continuous-testing-1.png, which looked AI-generated."
+    },
+    "stock-parcel-delivery.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Bench Accounting",
+      "url": "https://unsplash.com/photos/person-holding-cardboard-box-on-table-MGaFENpDCsw",
+      "imageUrl": "https://images.unsplash.com/photo-1449247666642-264389f5f5b1",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Packing an online order for delivery. Replaces ins-retail-advancements-reshaping-tomorrows-shopping-experience-2.jpg, which looked AI-generated."
+    },
+    "stock-container-port.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Barrett Ward",
+      "url": "https://unsplash.com/photos/red-and-blue-cargo-containers-5WQJ_ejZ7y8",
+      "imageUrl": "https://images.unsplash.com/photo-1606964212858-c215029db704",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Container port with cranes. Replaces ins-save-time-and-money-with-artificial-intelligence-in-supply-chain-1.jpg, which looked AI-generated."
+    },
+    "stock-grocery-aisle.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Joshua Rawson-Harris",
+      "url": "https://unsplash.com/photos/woman-shopping-in-grocery-store-aisle-YNaSz-E7Qss",
+      "imageUrl": "https://images.unsplash.com/photo-1521566652839-697aa473761a",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Shopper in a grocery aisle. Replaces ins-seamless-integration-of-workforce-management-with-retail.jpg, which looked AI-generated."
+    },
+    "stock-screen-review.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Centre for Ageing Better",
+      "url": "https://unsplash.com/photos/a-man-pointing-at-a-woman-wkFRvw2lTAg",
+      "imageUrl": "https://images.unsplash.com/photo-1664382951070-70a6e4ef8ed0",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Two colleagues reviewing work on a screen. Replaces ins-software-testing-shifts-beyond-test-early-test-often-2.jpg, which looked AI-generated."
+    },
+    "stock-automated-facility.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "PJ Wallace",
+      "url": "https://unsplash.com/photos/person-walking-through-industrial-factory-iE8gGyIrAAw",
+      "imageUrl": "https://images.unsplash.com/photo-1787422429941-b1966d776195",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Automated warehouse and production floor. Replaces ins-the-6-biggest-wms-challenges-facing-modern-operations-in-2026.jpg, which looked AI-generated."
+    },
+    "stock-dashboard-laptop.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Carlos Muza",
+      "url": "https://unsplash.com/photos/laptop-computer-on-glass-top-table-hpjSkU2UYSU",
+      "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Analytics dashboard on a laptop. Replaces ins-the-future-of-quality-assurance-a-deep-dive-into-automated-1.jpg, which looked AI-generated."
+    },
+    "stock-workforce-analytics.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Apex Virtual Education",
+      "url": "https://unsplash.com/photos/woman-working-on-laptop-with-charts-and-graphs-KNQUEQwTCY4",
+      "imageUrl": "https://images.unsplash.com/photo-1763038311036-6d18805537e5",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Working with workforce reports on a laptop. Replaces ukg-integration.jpg, which looked AI-generated."
+    },
+    "stock-warehouse-crew.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Adrian Sulyok",
+      "url": "https://unsplash.com/photos/workers-walking-through-warehouse-aisle-c_4eaGRDSVU",
+      "imageUrl": "https://images.unsplash.com/photo-1586528116022-aeda1613c63d",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Warehouse staff at work in a distribution center. Replaces banner-workforce-planning.jpg, which looked AI-generated."
+    },
+    "stock-engineering-team.jpg": {
+      "category": "Stock photo",
+      "source": "Unsplash",
+      "website": "unsplash.com",
+      "author": "Annie Spratt",
+      "url": "https://unsplash.com/photos/group-of-people-using-laptop-computer-QckxruozjRg",
+      "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c",
+      "licence": "Unsplash License",
+      "status": "ok",
+      "notes": "Team working together on laptops. Replaces banner-ai-engineered.jpg, which looked AI-generated."
+    },
+    "a4.jpg": {
+      "category": "Delaplex artwork",
+      "source": "Delaplex (MODEX 2026 recap graphic on the previous delaplex.com)",
+      "licence": "Delaplex-owned",
+      "status": "migrated",
+      "notes": "Same graphic as the MODEX 2026 article on the previous delaplex.com. Shows the MODEX 26 / MHI event name and logo, which belong to MHI.",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/top-seven-learnings-from-the-worlds-largest-supply-chain-experience/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/top-seven-learnings-from-the-worlds-largest-supply-chain-experience/"
+    },
+    "a5.jpg": {
+      "category": "Delaplex artwork",
+      "source": "Delaplex (Manifest 2026 recap graphic on the previous delaplex.com)",
+      "licence": "Delaplex-owned",
+      "status": "migrated",
+      "notes": "Same graphic as the Manifest 2026 article on the previous delaplex.com. Shows the Manifest and DHL names and logos, which belong to their owners.",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/top-7-strategic-learnings-from-manifest-2026/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/top-7-strategic-learnings-from-manifest-2026/"
+    },
+    "hero-lines.jpg": {
+      "category": "Delaplex artwork",
+      "source": "Delaplex brand line art",
+      "licence": "Delaplex-owned",
+      "status": "confirm",
+      "notes": "Delaplex brand line art. Not found in the archive of the previous delaplex.com: Marketing to confirm the source."
+    },
+    "hero-insights.jpg": {
+      "category": "Delaplex artwork",
+      "source": "delaplex.com (Insights page header)",
+      "licence": "Delaplex-owned",
+      "status": "migrated",
+      "notes": "Delaplex brand line art: the Insights header on the previous delaplex.com.",
+      "website": "delaplex.com",
+      "imageUrl": "https://delaplex.com/wp-content/uploads/2024/02/insights-header.jpg",
+      "archive": "https://web.archive.org/web/2024/https://delaplex.com/wp-content/uploads/2024/02/insights-header.jpg"
+    },
+    "logo.png": {
+      "category": "Delaplex brand",
+      "source": "Delaplex",
+      "licence": "Delaplex trademark",
+      "status": "ok"
+    },
+    "logo-footer.png": {
+      "category": "Delaplex brand",
+      "source": "Delaplex",
+      "licence": "Delaplex trademark",
+      "status": "ok"
+    },
+    "company-bisham.png": {
+      "category": "Delaplex group company",
+      "source": "Bisham Consulting (a Delaplex company)",
+      "licence": "Group trademark",
+      "status": "ok"
+    },
+    "company-blueberry.png": {
+      "category": "Delaplex group company",
+      "source": "Blueberry Systems (a Delaplex company)",
+      "licence": "Group trademark",
+      "status": "ok"
+    },
+    "award-clutch-leader-2023.webp": {
+      "category": "Award badge",
+      "source": "Clutch",
+      "licence": "Issuer's badge, used as awarded",
+      "status": "ok",
+      "notes": "Use only the issuer's official artwork, as long as the award is current."
+    },
+    "award-india-today.png": {
+      "category": "Award badge",
+      "source": "India Today",
+      "licence": "Issuer's artwork, used as awarded",
+      "status": "migrated",
+      "notes": "Confirm the image came from India Today or Delaplex, not a third-party photographer.",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/nitin-sachdeva-named-one-of-the-top-5-inspiring-successful-indian-personalities-by-india-today/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/nitin-sachdeva-named-one-of-the-top-5-inspiring-successful-indian-personalities-by-india-today/"
+    },
+    "award-iso.jpg": {
+      "category": "Certification mark",
+      "source": "ISO certification body",
+      "licence": "Certification mark, used as certified",
+      "status": "ok",
+      "notes": "Valid while the ISO 9001 / 27001 certificates are current."
+    },
+    "award-istqb-gold.png": {
+      "category": "Certification mark",
+      "source": "ISTQB",
+      "licence": "Partner programme badge, used as awarded",
+      "status": "ok",
+      "notes": "Valid while the Gold partner status is current."
+    },
+    "ukg-partnership.png": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (UKG partner page)",
+      "licence": "Delaplex (existing website use)",
+      "status": "migrated",
+      "notes": "Shows the UKG brand: use within UKG partner brand rules.",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/partners/ukg/"
+    },
+    "a1.jpg": {
+      "category": "Retired design-draft image",
+      "source": "Original design draft (source not recorded)",
+      "licence": "None on record",
+      "status": "retired",
+      "notes": "Replaced by stock-ai-analytics.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "a2.jpg": {
+      "category": "Retired design-draft image",
+      "source": "Original design draft (source not recorded)",
+      "licence": "None on record",
+      "status": "retired",
+      "notes": "Replaced by stock-warehouse-tablet.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "a3.jpg": {
+      "category": "Retired design-draft image",
+      "source": "Original design draft (source not recorded)",
+      "licence": "None on record",
+      "status": "retired",
+      "notes": "Replaced by stock-robotics.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "a6.jpg": {
+      "category": "Retired design-draft image",
+      "source": "Original design draft (source not recorded)",
+      "licence": "None on record",
+      "status": "retired",
+      "notes": "Replaced by stock-barcode-scan.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "a7.jpg": {
+      "category": "Retired design-draft image",
+      "source": "Original design draft (source not recorded)",
+      "licence": "None on record",
+      "status": "retired",
+      "notes": "Replaced by stock-retail-shelf.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "a8.jpg": {
+      "category": "Retired design-draft image",
+      "source": "Original design draft (source not recorded)",
+      "licence": "None on record",
+      "status": "retired",
+      "notes": "Replaced by stock-empty-shelves.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "a9.jpg": {
+      "category": "Retired design-draft image",
+      "source": "Original design draft (source not recorded)",
+      "licence": "None on record",
+      "status": "retired",
+      "notes": "Replaced by stock-software-testing.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "about.jpg": {
+      "category": "Retired design-draft image",
+      "source": "Original design draft (source not recorded)",
+      "licence": "None on record",
+      "status": "retired",
+      "notes": "Replaced by stock-team-meeting.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "hero-case-studies.jpg": {
+      "category": "Retired design-draft image",
+      "source": "Original design draft (source not recorded)",
+      "licence": "None on record",
+      "status": "retired",
+      "notes": "Replaced by stock-case-studies.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "ins-7-ways-ai-powered-rpa-tools-impact-logistics-industry-processes-1.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/7-ways-ai-powered-rpa-tools-impact-logistics-industry-processes/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/7-ways-ai-powered-rpa-tools-impact-logistics-industry-processes/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-7-ways-ai-powered-rpa-tools-impact-logistics-industry-processes.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/7-ways-ai-powered-rpa-tools-impact-logistics-industry-processes/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/7-ways-ai-powered-rpa-tools-impact-logistics-industry-processes/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-ai-driven-inventory-management-and-forecasting-apps.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/portfolio/ai-driven-inventory-management-and-forecasting-apps/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/portfolio/ai-driven-inventory-management-and-forecasting-apps/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-ai-in-retail-transforming-shopping-experiences-and-operational.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/ai-in-retail-transforming-shopping-experiences-and-operational-excellence/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/ai-in-retail-transforming-shopping-experiences-and-operational-excellence/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-art-continuous-testing-2.png": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/why-ongoing-testing-is-a-business-imperative/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/why-ongoing-testing-is-a-business-imperative/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-art-continuous-testing.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/why-ongoing-testing-is-a-business-imperative/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/why-ongoing-testing-is-a-business-imperative/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-art-manifest-2026.png": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/top-7-strategic-learnings-from-manifest-2026/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/top-7-strategic-learnings-from-manifest-2026/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-art-modex-2026.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/top-seven-learnings-from-the-worlds-largest-supply-chain-experience/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/top-seven-learnings-from-the-worlds-largest-supply-chain-experience/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-art-planogram.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/rethinking-planograms-how-to-future-proof-shelf-strategy-against-tariffs-and-disruption/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/rethinking-planograms-how-to-future-proof-shelf-strategy-against-tariffs-and-disruption/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-art-tariff-category.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/maximizing-margins-with-smarter-category-management/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/maximizing-margins-with-smarter-category-management/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-delaplex-acquires-celestia-crew-consultancy-to-enhance.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/delaplex-acquires-celestia-crew-consultancy-to-enhance-workforce-management-practices/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/delaplex-acquires-celestia-crew-consultancy-to-enhance-workforce-management-practices/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-delaplex-and-cycle-labs-deepen-strategic-partnership-to.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/delaplex-and-cycle-labs-deepen-strategic-partnership-to-transform-testing-as-a-service/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/delaplex-and-cycle-labs-deepen-strategic-partnership-to-transform-testing-as-a-service/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-delaplex-attends-modex-in-atlanta.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/delaplex-attends-modex-in-atlanta/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/delaplex-attends-modex-in-atlanta/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-delaplex-expands-partnership-with-open-sky-group-to-drive.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/delaplex-expands-partnership-with-open-sky-group-to-drive-growth-in-indian-and-s-e-asian-markets/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/delaplex-expands-partnership-with-open-sky-group-to-drive-growth-in-indian-and-s-e-asian-markets/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-delaplex-is-a-proud-sponsor-of-blue-yonder-icon-2024.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/delaplex-is-a-proud-sponsor-of-blue-yonder-icon-2024/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/delaplex-is-a-proud-sponsor-of-blue-yonder-icon-2024/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-delaplex-is-a-proud-sponsor-of-now-2024-rebus-user-conference.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/delaplex-is-a-proud-sponsor-of-now-2024-rebus-user-conference/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/delaplex-is-a-proud-sponsor-of-now-2024-rebus-user-conference/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-delaplex-limited-acquires-blueberry-systems-limited.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/delaplex-limited-acquires-blueberry-systems-limited/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/delaplex-limited-acquires-blueberry-systems-limited/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-delaplex-limited-and-bsnl-forge-strategic-partnership-to-launch-1.png": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/delaplex-limited-and-bsnl-forge-strategic-partnership-to-launch-pan-india-edge-micro-data-center-network/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/delaplex-limited-and-bsnl-forge-strategic-partnership-to-launch-pan-india-edge-micro-data-center-network/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-delaplex-limited-and-bsnl-forge-strategic-partnership-to-launch-2.png": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/delaplex-limited-and-bsnl-forge-strategic-partnership-to-launch-pan-india-edge-micro-data-center-network/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/delaplex-limited-and-bsnl-forge-strategic-partnership-to-launch-pan-india-edge-micro-data-center-network/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-delaplex-limited-and-bsnl-forge-strategic-partnership-to-launch.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/delaplex-limited-and-bsnl-forge-strategic-partnership-to-launch-pan-india-edge-micro-data-center-network/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/delaplex-limited-and-bsnl-forge-strategic-partnership-to-launch-pan-india-edge-micro-data-center-network/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-delaplex-limited-debuts-on-sme-platform-of-national-stock-1.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/delaplex-limited-debuts-on-sme-platform-of-national-stock-exchange/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/delaplex-limited-debuts-on-sme-platform-of-national-stock-exchange/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-delaplex-limited-debuts-on-sme-platform-of-national-stock-2.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/delaplex-limited-debuts-on-sme-platform-of-national-stock-exchange/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/delaplex-limited-debuts-on-sme-platform-of-national-stock-exchange/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-delaplex-limited-debuts-on-sme-platform-of-national-stock.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/delaplex-limited-debuts-on-sme-platform-of-national-stock-exchange/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/delaplex-limited-debuts-on-sme-platform-of-national-stock-exchange/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-delaplex-strengthens-uk-and-european-supply-chain-technology.png": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/delaplex-strengthens-uk-and-european-supply-chain-technology-capabilities-through-strategic-acquisition-of-bisham/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/delaplex-strengthens-uk-and-european-supply-chain-technology-capabilities-through-strategic-acquisition-of-bisham/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-designed-and-built-a-centralized-supply-chain-control-system.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/portfolio/designed-and-built-a-centralized-supply-chain-control-system/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/portfolio/designed-and-built-a-centralized-supply-chain-control-system/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-event-labor-and-talent-mobile-scheduling-platform.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/portfolio/event-labor-and-talent-mobile-scheduling-platform/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/portfolio/event-labor-and-talent-mobile-scheduling-platform/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-gpm-blue-yonder-wfm.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/portfolio/retail-advanced-scheduling-solution-using-blue-yonder-wfm-system/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/portfolio/retail-advanced-scheduling-solution-using-blue-yonder-wfm-system/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-how-do-supply-chain-consultants-bring-value-to-your-organization-1.png": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/how-do-supply-chain-consultants-bring-value-to-your-organization/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/how-do-supply-chain-consultants-bring-value-to-your-organization/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-how-do-supply-chain-consultants-bring-value-to-your-organization-2.png": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/how-do-supply-chain-consultants-bring-value-to-your-organization/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/how-do-supply-chain-consultants-bring-value-to-your-organization/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-how-do-supply-chain-consultants-bring-value-to-your-organization.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/how-do-supply-chain-consultants-bring-value-to-your-organization/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/how-do-supply-chain-consultants-bring-value-to-your-organization/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-join-delaplex-at-anaplan-connect-mumbai-2025.png": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/join-delaplex-at-anaplan-connect-mumbai-2025/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/join-delaplex-at-anaplan-connect-mumbai-2025/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-join-delaplex-at-icon-2025-to-explore-intelligent-supply-chain.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/join-delaplex-at-icon-2025-to-explore-intelligent-supply-chain-solutions/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/join-delaplex-at-icon-2025-to-explore-intelligent-supply-chain-solutions/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-leading-the-edge-revolution-delaplex-and-bsnl-launch-indias.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/leading-the-edge-revolution-delaplex-and-bsnl-launch-indias-first-micro-data-center-in-telangana/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/leading-the-edge-revolution-delaplex-and-bsnl-launch-indias-first-micro-data-center-in-telangana/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-maximizing-workforce-management-efficiency-through-proactive.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/portfolio/maximizing-workforce-management-efficiency-through-proactive-customer-support-strategies/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/portfolio/maximizing-workforce-management-efficiency-through-proactive-customer-support-strategies/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-next-gen-online-training-solution-for-construction-education.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/portfolio/next-gen-online-training-solution-for-construction-education/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/portfolio/next-gen-online-training-solution-for-construction-education/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-nitin-sachdeva-named-one-of-the-top-5-inspiring-successful-1.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/nitin-sachdeva-named-one-of-the-top-5-inspiring-successful-indian-personalities-by-india-today/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/nitin-sachdeva-named-one-of-the-top-5-inspiring-successful-indian-personalities-by-india-today/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-nitin-sachdeva-named-one-of-the-top-5-inspiring-successful-2.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/nitin-sachdeva-named-one-of-the-top-5-inspiring-successful-indian-personalities-by-india-today/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/nitin-sachdeva-named-one-of-the-top-5-inspiring-successful-indian-personalities-by-india-today/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-nitin-sachdeva-named-one-of-the-top-5-inspiring-successful.png": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/nitin-sachdeva-named-one-of-the-top-5-inspiring-successful-indian-personalities-by-india-today/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/nitin-sachdeva-named-one-of-the-top-5-inspiring-successful-indian-personalities-by-india-today/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-omnichannel-strategies-creating-growth-and-value-for-retail-1.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/omnichannel-strategies-creating-growth-and-value-for-retail/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/omnichannel-strategies-creating-growth-and-value-for-retail/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-omnichannel-strategies-creating-growth-and-value-for-retail-2.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/omnichannel-strategies-creating-growth-and-value-for-retail/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/omnichannel-strategies-creating-growth-and-value-for-retail/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-omnichannel-strategies-creating-growth-and-value-for-retail.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/omnichannel-strategies-creating-growth-and-value-for-retail/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/omnichannel-strategies-creating-growth-and-value-for-retail/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-optimized-food-service-management-software-and-operations.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/portfolio/optimized-food-service-management-software-and-operations/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/portfolio/optimized-food-service-management-software-and-operations/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-optimized-wfm-with-data-integration-and-reconciliation-system.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/portfolio/optimized-wfm-with-data-integration-and-reconciliation-system/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/portfolio/optimized-wfm-with-data-integration-and-reconciliation-system/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-overcoming-eight-key-cx-technology-challenges-in-retail-1.png": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/overcoming-eight-key-cx-technology-challenges-in-retail/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/overcoming-eight-key-cx-technology-challenges-in-retail/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-overcoming-eight-key-cx-technology-challenges-in-retail-2.png": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/overcoming-eight-key-cx-technology-challenges-in-retail/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/overcoming-eight-key-cx-technology-challenges-in-retail/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-overcoming-eight-key-cx-technology-challenges-in-retail.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/overcoming-eight-key-cx-technology-challenges-in-retail/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/overcoming-eight-key-cx-technology-challenges-in-retail/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-retail-advancements-reshaping-tomorrows-shopping-experience-1.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/retail-advancements-reshaping-tomorrows-shopping-experience/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/retail-advancements-reshaping-tomorrows-shopping-experience/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-retail-advancements-reshaping-tomorrows-shopping-experience.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/retail-advancements-reshaping-tomorrows-shopping-experience/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/retail-advancements-reshaping-tomorrows-shopping-experience/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-retail-tech-trends-whats-shaping-the-industry-in-2024-1.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/retail-tech-trends-whats-shaping-the-industry-in-2024/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/retail-tech-trends-whats-shaping-the-industry-in-2024/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-retail-tech-trends-whats-shaping-the-industry-in-2024-2.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/retail-tech-trends-whats-shaping-the-industry-in-2024/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/retail-tech-trends-whats-shaping-the-industry-in-2024/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-retail-tech-trends-whats-shaping-the-industry-in-2024.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/retail-tech-trends-whats-shaping-the-industry-in-2024/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/retail-tech-trends-whats-shaping-the-industry-in-2024/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-save-time-and-money-with-artificial-intelligence-in-supply-chain-2.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/save-time-and-money-with-artificial-intelligence-in-supply-chain/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/save-time-and-money-with-artificial-intelligence-in-supply-chain/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-save-time-and-money-with-artificial-intelligence-in-supply-chain.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/save-time-and-money-with-artificial-intelligence-in-supply-chain/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/save-time-and-money-with-artificial-intelligence-in-supply-chain/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-software-testing-shifts-beyond-test-early-test-often-1.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/software-testing-shifts-beyond-test-early-test-often/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/software-testing-shifts-beyond-test-early-test-often/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-software-testing-shifts-beyond-test-early-test-often.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/software-testing-shifts-beyond-test-early-test-often/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/software-testing-shifts-beyond-test-early-test-often/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-speed-to-market-a-competitive-edge-with-staffing-augmentation-1.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/speed-to-market-a-competitive-edge-with-staffing-augmentation/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/speed-to-market-a-competitive-edge-with-staffing-augmentation/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-speed-to-market-a-competitive-edge-with-staffing-augmentation-2.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/speed-to-market-a-competitive-edge-with-staffing-augmentation/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/speed-to-market-a-competitive-edge-with-staffing-augmentation/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-speed-to-market-a-competitive-edge-with-staffing-augmentation.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/speed-to-market-a-competitive-edge-with-staffing-augmentation/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/speed-to-market-a-competitive-edge-with-staffing-augmentation/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-supply-chain-optimization-technologies-to-navigate-disruptions.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/supply-chain-optimization-technologies-to-navigate-disruptions/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/supply-chain-optimization-technologies-to-navigate-disruptions/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-tariffs-turbulence-and-tinsel-is-your-supply-chain-strategy-1.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/tariffs-turbulence-and-tinsel-is-your-supply-chain-strategy-holiday-ready/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/tariffs-turbulence-and-tinsel-is-your-supply-chain-strategy-holiday-ready/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-tariffs-turbulence-and-tinsel-is-your-supply-chain-strategy.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/tariffs-turbulence-and-tinsel-is-your-supply-chain-strategy-holiday-ready/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/tariffs-turbulence-and-tinsel-is-your-supply-chain-strategy-holiday-ready/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-the-future-of-quality-assurance-a-deep-dive-into-automated-2.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/the-future-of-quality-assurance-a-deep-dive-into-automated-software-testing/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/the-future-of-quality-assurance-a-deep-dive-into-automated-software-testing/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-the-future-of-quality-assurance-a-deep-dive-into-automated.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/the-future-of-quality-assurance-a-deep-dive-into-automated-software-testing/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/the-future-of-quality-assurance-a-deep-dive-into-automated-software-testing/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-the-power-of-data-analytics-outsourcing-1.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/the-power-of-data-analytics-outsourcing/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/the-power-of-data-analytics-outsourcing/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-the-power-of-data-analytics-outsourcing-2.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/the-power-of-data-analytics-outsourcing/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/the-power-of-data-analytics-outsourcing/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-the-power-of-data-analytics-outsourcing.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/the-power-of-data-analytics-outsourcing/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/the-power-of-data-analytics-outsourcing/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-top-supply-chain-tech-trends-in-2024-an-opportunity-for-growth-1.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/top-supply-chain-tech-trends-in-2024-an-opportunity-for-growth/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/top-supply-chain-tech-trends-in-2024-an-opportunity-for-growth/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-top-supply-chain-tech-trends-in-2024-an-opportunity-for-growth-2.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/top-supply-chain-tech-trends-in-2024-an-opportunity-for-growth/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/top-supply-chain-tech-trends-in-2024-an-opportunity-for-growth/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-top-supply-chain-tech-trends-in-2024-an-opportunity-for-growth.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/top-supply-chain-tech-trends-in-2024-an-opportunity-for-growth/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/top-supply-chain-tech-trends-in-2024-an-opportunity-for-growth/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-transforming-workforce-integration-through-scalable-innovations.png": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/portfolio/transforming-workforce-integration-through-scalable-innovations/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/portfolio/transforming-workforce-integration-through-scalable-innovations/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ins-updated-and-deployed-an-integrated-pos-system.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/portfolio/updated-and-deployed-an-integrated-pos-system/",
+      "archive": "https://web.archive.org/web/2024*/https://delaplex.com/portfolio/updated-and-deployed-an-integrated-pos-system/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the article, news item or case study on the previous delaplex.com."
+    },
+    "ukg-consulting.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (UKG partner page)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/partners/ukg/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the UKG partner page on the previous delaplex.com."
+    },
+    "ukg-planning.jpg": {
+      "category": "Delaplex website image",
+      "source": "delaplex.com (UKG partner page)",
+      "website": "delaplex.com",
+      "url": "https://delaplex.com/partners/ukg/",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the UKG partner page on the previous delaplex.com."
+    },
+    "ins-7-ways-ai-powered-rpa-tools-impact-logistics-industry-processes-2.jpg": {
+      "category": "Retired image",
+      "source": "delaplex.com (previous website)",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "retired",
+      "notes": "Looked AI-generated. Replaced by stock-warehouse-robots.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "ins-ai-in-retail-transforming-shopping-experiences-and-operational-1.png": {
+      "category": "Retired image",
+      "source": "delaplex.com (previous website)",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "retired",
+      "notes": "Looked AI-generated. Replaced by stock-self-checkout.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "ins-ai-in-retail-transforming-shopping-experiences-and-operational-2.png": {
+      "category": "Retired image",
+      "source": "delaplex.com (previous website)",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "retired",
+      "notes": "Looked AI-generated. Replaced by stock-shopping-bags.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "ins-art-connected-warehouse.jpg": {
+      "category": "Retired image",
+      "source": "delaplex.com (previous website)",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "retired",
+      "notes": "Looked AI-generated. Replaced by stock-warehouse-amr.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "ins-art-connected-warehouse-1.jpg": {
+      "category": "Retired image",
+      "source": "delaplex.com (previous website)",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "retired",
+      "notes": "Looked AI-generated. Replaced by stock-operations-team.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "ins-art-modern-dc.jpg": {
+      "category": "Retired image",
+      "source": "delaplex.com (previous website)",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "retired",
+      "notes": "Looked AI-generated. Replaced by stock-distribution-center.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "ins-art-continuous-testing-1.png": {
+      "category": "Retired image",
+      "source": "delaplex.com (previous website)",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "retired",
+      "notes": "Looked AI-generated. Replaced by stock-developer-desk.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "ins-retail-advancements-reshaping-tomorrows-shopping-experience-2.jpg": {
+      "category": "Retired image",
+      "source": "delaplex.com (previous website)",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "retired",
+      "notes": "Looked AI-generated. Replaced by stock-parcel-delivery.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "ins-save-time-and-money-with-artificial-intelligence-in-supply-chain-1.jpg": {
+      "category": "Retired image",
+      "source": "delaplex.com (previous website)",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "retired",
+      "notes": "Looked AI-generated. Replaced by stock-container-port.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "ins-seamless-integration-of-workforce-management-with-retail.jpg": {
+      "category": "Retired image",
+      "source": "delaplex.com (previous website)",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "retired",
+      "notes": "Looked AI-generated. Replaced by stock-grocery-aisle.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "ins-software-testing-shifts-beyond-test-early-test-often-2.jpg": {
+      "category": "Retired image",
+      "source": "delaplex.com (previous website)",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "retired",
+      "notes": "Looked AI-generated. Replaced by stock-screen-review.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "ins-the-6-biggest-wms-challenges-facing-modern-operations-in-2026.jpg": {
+      "category": "Retired image",
+      "source": "delaplex.com (previous website)",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "retired",
+      "notes": "Looked AI-generated. Replaced by stock-automated-facility.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "ins-the-future-of-quality-assurance-a-deep-dive-into-automated-1.jpg": {
+      "category": "Retired image",
+      "source": "delaplex.com (previous website)",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "retired",
+      "notes": "Looked AI-generated. Replaced by stock-dashboard-laptop.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "ukg-integration.jpg": {
+      "category": "Retired image",
+      "source": "delaplex.com (previous website)",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "retired",
+      "notes": "Looked AI-generated. Replaced by stock-workforce-analytics.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "banner-workforce-planning.jpg": {
+      "category": "Retired image",
+      "source": "delaplex.com (previous website)",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "retired",
+      "notes": "Looked AI-generated. Replaced by stock-warehouse-crew.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    },
+    "banner-ai-engineered.jpg": {
+      "category": "Retired image",
+      "source": "delaplex.com (previous website)",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "retired",
+      "notes": "Looked AI-generated. Replaced by stock-engineering-team.jpg. Not used on the site: do not reuse; delete it from the Media library."
+    }
+  },
+  "rules": [
+    {
+      "match": "^(team|leader)-",
+      "category": "Staff photo",
+      "source": "Delaplex (supplied by Delaplex or taken from delaplex.com / delaplex.in)",
+      "licence": "Delaplex-owned, used with the person's consent",
+      "status": "ok",
+      "notes": "Remove when the person leaves or withdraws consent."
+    },
+    {
+      "match": "^ins-",
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the previous delaplex.com.",
+      "website": "delaplex.com"
+    },
+    {
+      "match": "^(ukg|banner)-",
+      "category": "Delaplex website image",
+      "source": "delaplex.com (previous website)",
+      "licence": "Delaplex (used on its previous website)",
+      "status": "migrated",
+      "notes": "Carried over from the previous delaplex.com.",
+      "website": "delaplex.com"
+    },
+    {
+      "match": "^partner-",
+      "category": "Partner logo",
+      "source": "Partner company (as published on delaplex.com)",
+      "licence": "Partner trademark, used under the partner programme",
+      "status": "ok",
+      "notes": "Follow each partner's brand guidelines; some require their official partner badge."
+    }
+  ],
+  "external": [
+    {
+      "file": "DMCA compliance badge",
+      "url": "https://www.dmca.com/img/dmca-compliant-grayscale.png",
+      "category": "Compliance badge",
+      "source": "DMCA.com",
+      "licence": "Provided for Delaplex's DMCA compliance listing",
+      "status": "ok",
+      "notes": "Loaded from dmca.com in the footer."
+    }
+  ],
+  "licences": {
+    "Unsplash License": {
+      "url": "https://unsplash.com/license",
+      "summary": "Free to use for commercial and non-commercial purposes, no permission or credit required. You may not sell the photos unaltered or use them to build a competing photo service. People shown have not necessarily signed a model release, so don't imply they endorse Delaplex or are Delaplex staff or clients."
+    }
+  }
+}

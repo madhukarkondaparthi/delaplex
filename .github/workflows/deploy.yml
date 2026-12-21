@@ -1,0 +1,62 @@
+name: Deploy to delaplex.com
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Branch, tag or commit to deploy (default main)
+        required: false
+        default: main
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.ref || github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install
+        run: npm ci --omit=dev --no-audit --no-fund
+      - name: Syntax check (server)
+        run: for f in server/*.js scripts/*.mjs; do node --check "$f"; done
+      - name: Start the app and check the main pages
+        run: |
+          mkdir -p /tmp/ci/up
+          NODE_ENV=production DB_FILE=/tmp/ci/cms.sqlite UPLOADS_DIR=/tmp/ci/up PORT=4000 LISTEN_HOST=127.0.0.1 \
+            SITE_URL=https://delaplex.com ALLOWED_HOSTS=delaplex.com RESET_LOGINS_ON_START=off node server/index.js > /tmp/ci/app.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf -o /dev/null -H Host:delaplex.com http://127.0.0.1:4000/ && break; sleep 1; done
+          H="-H Host:delaplex.com"; U=http://127.0.0.1:4000
+          test "$(curl -s -o /dev/null -w '%{http_code}' $H $U/us-en/about)" = 200
+          test "$(curl -s -o /dev/null -w '%{http_code}' $H $U/us-en/no-such-page-check)" = 404
+          curl -s $H $U/sitemap.xml | grep -q "<sitemapindex"
+          echo "App starts and main pages answer correctly"
+
+  deploy:
+    needs: check
+    if: github.event_name != 'pull_request'     # pull requests are only checked, never deployed
+    runs-on: ubuntu-latest
+    # The "production" environment can require a reviewer's approval before this runs (SETUP step 6).
+    environment: production
+    steps:
+      - name: Deploy over SSH
+        env:
+          SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+          HOST: ${{ secrets.DEPLOY_HOST }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          # The server's authorized_keys runs only /root/deploy-delaplex.sh for this key; the argument is the commit.
+          ssh -i ~/.ssh/deploy -o IdentitiesOnly=yes "root@$HOST" "${{ github.event.inputs.ref && github.event.inputs.ref || github.sha }}"

@@ -1,0 +1,8 @@
+{
+  "name": "delaplex-corporate-website",
+  "version": "1.8.9",
+  "builtAt": "2026-12-17T13:08:41.877Z",
+  "commit": "b553cb2",
+  "dirty": true,
+  "node": ">=24"
+}

@@ -1,0 +1,1252 @@
+{
+  "collections": {
+    "pillars": {
+      "supply-chain": {
+        "name": "Opérations supply chain",
+        "short": "Supply chain",
+        "tagline": "Optimisez vos opérations supply chain grâce à la planification stratégique, l’amélioration des processus et l’analyse des données.",
+        "intro": "Forts de plus de 18 ans d’expérience en supply chain, nous aidons distributeurs, grossistes et prestataires 3PL à évaluer, déployer et améliorer en continu les plateformes qui pilotent leurs entrepôts, magasins et cycles de planification.",
+        "approach": [
+          "Évaluer",
+          "Concevoir",
+          "Déployer",
+          "Stabiliser",
+          "Optimiser"
+        ]
+      },
+      "workforce": {
+        "name": "Gestion des effectifs",
+        "short": "Effectifs",
+        "tagline": "Connectez les processus RH de l’intégration à la paie et alignez planification et gestion du travail sur la demande opérationnelle.",
+        "intro": "Nous déployons et optimisons les solutions WFM d’entreprise pour que chaque poste, chaque tâche et chaque règle de paie reflètent la demande réelle – en magasin, en entrepôt et en centre de contact.",
+        "approach": [
+          "Découvrir",
+          "Configurer",
+          "Intégrer",
+          "Déployer",
+          "Améliorer"
+        ]
+      },
+      "digital-engineering": {
+        "name": "Ingénierie numérique & IA",
+        "short": "Ingénierie & IA",
+        "tagline": "Concevez et modernisez des logiciels qui connectent les systèmes, intègrent l’IA et évoluent avec votre entreprise.",
+        "intro": "Nos expertises couvrent le développement logiciel, l’architecture d’entreprise, le cloud, l’intégration, la qualité logicielle et l’IA – conçus autour de vos exigences métier, de vos systèmes existants et de la performance à long terme.",
+        "approach": [
+          "Stratégie",
+          "Architecture",
+          "Développement",
+          "Validation",
+          "Évolution"
+        ]
+      },
+      "infrastructure": {
+        "name": "Cloud, infrastructure & services managés",
+        "short": "Cloud & infra",
+        "tagline": "Bâtissez une infrastructure IT résiliente et évolutive qui améliore la performance, renforce la sécurité et accompagne votre croissance.",
+        "intro": "Du cloud et de l’hébergement d’intégrations au helpdesk, aux micro data centers et à la connectivité 5G, nous exploitons et améliorons les systèmes dont dépendent vos opérations.",
+        "approach": [
+          "Évaluer",
+          "Architecturer",
+          "Transitionner",
+          "Exploiter",
+          "Améliorer"
+        ]
+      }
+    },
+    "capabilities": {
+      "warehouse-management": {
+        "name": "Gestion d’entrepôt (WMS)",
+        "summary": "Sélectionnez, déployez, mettez à niveau et optimisez vos plateformes WMS pour que réception, adressage, préparation et expédition suivent les volumes.",
+        "challenges": [
+          "Des personnalisations WMS historiques qui bloquent les mises à niveau",
+          "Des pics de volume qui révèlent des failles d’adressage et de main-d’œuvre",
+          "Des données WMS, LMS et transport déconnectées",
+          "Des mises en service longues sur des réseaux multi-sites"
+        ],
+        "offerings": [
+          [
+            "Sélection WMS & business case",
+            "Évaluation indépendante des éditeurs selon vos exigences opérationnelles et le coût total."
+          ],
+          [
+            "Déploiement & rollout",
+            "Configuration, intégration et playbooks de déploiement site par site."
+          ],
+          [
+            "Mises à niveau & migration SaaS",
+            "Passage de l’on-premise aux versions cloud en résorbant la dette technique."
+          ],
+          [
+            "Tests de non-régression automatisés",
+            "Suites de tests Cycle Labs qui sécurisent chaque version."
+          ],
+          [
+            "Optimisation main-d’œuvre & adressage",
+            "Standards de travail et logique d’adressage calés sur vos profils de commande réels."
+          ],
+          [
+            "Hypercare & support managé",
+            "Cellule de pilotage après mise en service et backlog d’amélioration continue."
+          ]
+        ],
+        "faq": [
+          [
+            "Travaillez-vous avec notre éditeur WMS actuel ?",
+            "Oui. Nous sommes partenaires de Blue Yonder, Oracle, Infor et Dassault Delmia et restons neutres lors de la sélection."
+          ],
+          [
+            "Accompagnez-vous les déploiements multi-sites ?",
+            "Nos playbooks sont conçus pour des déploiements par phases avec un modèle reproductible par site."
+          ]
+        ]
+      },
+      "store-operations": {
+        "name": "Opérations magasin",
+        "summary": "Connectez l’exécution en magasin – tâches, personnel, stocks et communication – pour que la stratégie du siège se concrétise sur le terrain.",
+        "challenges": [
+          "Des initiatives du siège exécutées de façon inégale selon les magasins",
+          "Des tâches manuelles et des check-lists papier",
+          "Peu de visibilité sur le personnel et la conformité en magasin"
+        ],
+        "offerings": [
+          [
+            "Gestion des tâches & de l’exécution",
+            "Pilotage numérique des tâches et suivi de conformité pour chaque site."
+          ],
+          [
+            "Alignement du personnel en magasin",
+            "Plannings calés sur le trafic, les livraisons et les tâches."
+          ],
+          [
+            "Communication terrain",
+            "Engagement mobile avec WorkJam et Logile."
+          ],
+          [
+            "Intégration des systèmes magasin",
+            "Données caisse, WFM et stocks dans une vue opérationnelle unique."
+          ]
+        ],
+        "faq": [
+          [
+            "En combien de temps un pilote magasin peut-il démarrer ?",
+            "Un pilote démarre généralement en 8 à 12 semaines sur un groupe représentatif de magasins."
+          ]
+        ]
+      },
+      "robotics-automation": {
+        "name": "Robotique & automatisation",
+        "summary": "Planifiez, intégrez et orchestrez AMR, robots de préparation et convoyeurs avec votre WMS et votre modèle de main-d’œuvre.",
+        "challenges": [
+          "Un ROI incertain pour les investissements d’automatisation",
+          "Des robots qui fonctionnent en silo par rapport au WMS",
+          "La conduite du changement pour des flux mixtes entre humains et robots"
+        ],
+        "offerings": [
+          [
+            "Diagnostic de maturité d’automatisation",
+            "Analyse des processus et volumes pour cibler les automatisations rentables."
+          ],
+          [
+            "Intégration WMS, WES et robotique",
+            "Couche d’orchestration reliant les robots aux systèmes de commandes et de main-d’œuvre."
+          ],
+          [
+            "Simulation & jumeau numérique",
+            "Modélisez le débit avant d’engager du capital."
+          ],
+          [
+            "Montée en charge opérationnelle",
+            "Formation, KPI et réglages jusqu’à la stabilisation."
+          ]
+        ],
+        "faq": [
+          [
+            "Êtes-vous liés à un fabricant de robots ?",
+            "Non. Nous nous concentrons sur l’intégration et l’orchestration multi-fournisseurs."
+          ]
+        ]
+      },
+      "merchandise-financial-planning": {
+        "name": "Planification financière merchandising",
+        "summary": "Alignez plans merchandising, assortiment et finances grâce à des plateformes de planification connectées et des données fiables.",
+        "challenges": [
+          "Des cycles de planification sur tableur",
+          "Des plans déconnectés des ventes et stocks réels",
+          "Des reprévisions lentes quand la demande change"
+        ],
+        "offerings": [
+          [
+            "Conception du processus de planification",
+            "Flux top-down et bottom-up pour chaque horizon."
+          ],
+          [
+            "Déploiement de plateforme",
+            "Solutions de planification Anaplan et Blue Yonder."
+          ],
+          [
+            "Données & intégration",
+            "Flux automatisés depuis l’ERP, la caisse et les systèmes de stock."
+          ]
+        ],
+        "faq": [
+          [
+            "Quels horizons de planification couvrez-vous ?",
+            "Les plans financiers pré-saison, en saison et à long terme."
+          ]
+        ]
+      },
+      "category-management": {
+        "name": "Category management",
+        "summary": "Gestion de l’espace, de l’assortiment et des planogrammes assistée par l’IA, qui s’adapte aux droits de douane, aux ruptures et aux nouveaux comportements d’achat.",
+        "challenges": [
+          "Des planogrammes figés dans un environnement de coûts volatil",
+          "Des décisions d’assortiment sans données locales",
+          "Une réaction lente aux évolutions fournisseurs et douanières"
+        ],
+        "offerings": [
+          [
+            "Modernisation espace & planogrammes",
+            "Planogrammes par scénarios intégrés aux données temps réel."
+          ],
+          [
+            "Optimisation de l’assortiment",
+            "Assortiments localisés selon les signaux de demande."
+          ],
+          [
+            "Insights catégorie pilotés par l’IA",
+            "Des modèles qui signalent tôt les risques de marge et de disponibilité."
+          ]
+        ],
+        "faq": [
+          [
+            "Pouvez-vous intégrer notre outil de space planning actuel ?",
+            "Oui. Nous enrichissons souvent les outils existants avec des données et de l’automatisation plutôt que de les remplacer."
+          ]
+        ]
+      },
+      "wfm-implementation": {
+        "name": "Déploiement WFM",
+        "summary": "Déploiement de bout en bout de plateformes de gestion des effectifs pour des organisations multi-sites complexes.",
+        "challenges": [
+          "Des règles syndicales, d’heures supplémentaires et locales complexes",
+          "Plusieurs anciens systèmes de pointage",
+          "Des déploiements sur des centaines de sites"
+        ],
+        "offerings": [
+          [
+            "Conception de la solution",
+            "Règles, rôles et workflows alignés sur votre modèle de main-d’œuvre."
+          ],
+          [
+            "Configuration & intégration",
+            "Intégrations RH, paie et caisse."
+          ],
+          [
+            "Usine de déploiement",
+            "Vagues de déploiement reproductibles avec formation et hypercare."
+          ],
+          [
+            "Mises à niveau",
+            "Migrations de version et SaaS avec tests automatisés."
+          ]
+        ],
+        "faq": [
+          [
+            "Quelle est la durée d’un déploiement type ?",
+            "Cela dépend du périmètre ; notre programme GPM a été déployé par vagues sur 1 400 sites."
+          ]
+        ]
+      },
+      "scheduling-labor": {
+        "name": "Planification & optimisation du travail",
+        "summary": "Prévisions fondées sur la demande et planification automatisée pour maîtriser la masse salariale sans dégrader le service.",
+        "challenges": [
+          "Sur- et sous-effectifs par rapport à la demande",
+          "Des managers qui passent des heures sur les plannings",
+          "Des budgets de personnel déconnectés des prévisions"
+        ],
+        "offerings": [
+          [
+            "Prévision de la demande",
+            "Inducteurs de trafic, de ventes et de tâches modélisés par site."
+          ],
+          [
+            "Planification automatisée",
+            "Des plannings optimisés qui respectent règles et préférences."
+          ],
+          [
+            "Standards de travail",
+            "Des standards établis pour les tâches en magasin et en entrepôt."
+          ],
+          [
+            "Planification centrale du personnel",
+            "Alignement entre budget et planning au niveau de l’entreprise."
+          ]
+        ],
+        "faq": [
+          [
+            "Construisez-vous des standards de travail ?",
+            "Oui, nos ingénieurs méthodes construisent et maintiennent les standards de travail."
+          ]
+        ]
+      },
+      "onboarding-to-pay": {
+        "name": "De l’intégration à la paie",
+        "summary": "Réunissez recrutement, intégration, temps de présence et paie dans un cycle de vie collaborateur connecté.",
+        "challenges": [
+          "Des transferts manuels entre RH, WFM et paie",
+          "Des erreurs de paie dues à un pointage fragmenté",
+          "Une intégration lente des saisonniers"
+        ],
+        "offerings": [
+          [
+            "Harmonisation des processus",
+            "Un flux standard de l’offre au premier salaire."
+          ],
+          [
+            "Temps & présence",
+            "Une saisie fiable sur tous les appareils et sites."
+          ],
+          [
+            "Intégration de la paie",
+            "Des données de paie vérifiées et traçables."
+          ]
+        ],
+        "faq": [
+          [
+            "Le recrutement saisonnier peut-il être automatisé ?",
+            "Oui. Nous automatisons les étapes d’intégration et le provisionnement pour les forts volumes saisonniers."
+          ]
+        ]
+      },
+      "frontline-engagement": {
+        "name": "Engagement des équipes terrain",
+        "summary": "Échanges de postes, tâches et communication sur mobile pour donner aux équipes terrain flexibilité et clarté.",
+        "challenges": [
+          "Un fort turnover sur le terrain",
+          "Aucun canal direct vers les salariés horaires",
+          "Des structures de postes rigides"
+        ],
+        "offerings": [
+          [
+            "Applications mobiles",
+            "Bourse aux postes et gestion des tâches avec WorkJam."
+          ],
+          [
+            "Communication & formation",
+            "Messages ciblés et micro-learning."
+          ],
+          [
+            "Analyse de l’engagement",
+            "Mesurez l’adoption, la fidélisation et l’exécution."
+          ]
+        ],
+        "faq": [
+          [
+            "Cela fonctionne-t-il avec notre WFM ?",
+            "Oui, les applications d’engagement s’intègrent directement à Blue Yonder, Verint et d’autres."
+          ]
+        ]
+      },
+      "labor-compliance": {
+        "name": "Conformité sociale",
+        "summary": "Planification prévisionnelle, conformité des pauses et des heures supplémentaires intégrées aux règles et surveillées en continu.",
+        "challenges": [
+          "Des lois sur la planification prévisible en constante évolution",
+          "Un risque de pénalités en cas de non-respect des pauses",
+          "Une préparation d’audit coûteuse"
+        ],
+        "offerings": [
+          [
+            "Conception des règles de conformité",
+            "Règles propres à chaque juridiction configurées dans le WFM."
+          ],
+          [
+            "Surveillance & alertes",
+            "Exceptions en temps réel pour les managers."
+          ],
+          [
+            "Rapports d’audit",
+            "Des dossiers de preuves prêts à l’emploi."
+          ]
+        ],
+        "faq": [
+          [
+            "Quelles juridictions couvrez-vous ?",
+            "Nous configurons les règles fédérales, étatiques et municipales américaines et leurs équivalents internationaux."
+          ]
+        ]
+      },
+      "ai-ml": {
+        "name": "IA & machine learning",
+        "summary": "De la maturité IA aux modèles et agents en production intégrés aux processus opérationnels.",
+        "challenges": [
+          "Des pilotes IA qui n’atteignent jamais la production",
+          "Des données pas prêtes pour l’IA",
+          "Des inquiétudes sur la gouvernance et la sécurité"
+        ],
+        "offerings": [
+          [
+            "Diagnostic de maturité IA",
+            "Évaluez données, plateformes et compétences ; priorisez les cas d’usage."
+          ],
+          [
+            "IA générative & agents",
+            "Copilotes et agents pour planificateurs, analystes et équipes terrain."
+          ],
+          [
+            "Modèles prédictifs",
+            "Prévision, détection d’anomalies et optimisation."
+          ],
+          [
+            "MLOps & gouvernance",
+            "Déploiement, supervision et contrôles d’IA responsable."
+          ]
+        ],
+        "faq": [
+          [
+            "Par où commencer avec l’IA ?",
+            "Commencez par notre diagnostic gratuit de maturité IA pour prioriser les cas d’usage selon leur valeur et leur faisabilité."
+          ]
+        ]
+      },
+      "custom-software": {
+        "name": "Développement logiciel sur mesure",
+        "summary": "Ingénierie produit pour le web, le mobile et les plateformes d’entreprise – conçue pour s’intégrer et évoluer.",
+        "challenges": [
+          "Des outils standards inadaptés aux processus différenciants",
+          "Une capacité de livraison interne limitée",
+          "Une qualité d’ingénierie inégale"
+        ],
+        "offerings": [
+          [
+            "Product discovery",
+            "Exigences, UX et architecture avant le développement."
+          ],
+          [
+            "Ingénierie full-stack",
+            "Développement web, mobile et API cloud-native."
+          ],
+          [
+            "Équipes dédiées",
+            "Squads pluridisciplinaires issues de nos centres de développement mondiaux."
+          ]
+        ],
+        "faq": [
+          [
+            "Proposez-vous des équipes dédiées ?",
+            "Oui, depuis nos centres de développement de Nagpur, Pune, Hyderabad et Bengaluru."
+          ]
+        ]
+      },
+      "application-modernization": {
+        "name": "Modernisation applicative",
+        "summary": "Re-plateformez, refactorez et ré-architecturez vos applications historiques pour le cloud, les API et l’IA.",
+        "challenges": [
+          "Des monolithes qui freinent chaque évolution",
+          "Des coûts de maintenance en hausse",
+          "Une pénurie de compétences sur les technologies anciennes"
+        ],
+        "offerings": [
+          [
+            "Analyse du portefeuille",
+            "Décidez application par application : rehost, refactor, rebuild ou retrait."
+          ],
+          [
+            "Migration cloud",
+            "Migration progressive vers Azure ou AWS."
+          ],
+          [
+            "Exposition par API",
+            "Exposez les fonctions historiques sous forme de services sécurisés."
+          ]
+        ],
+        "faq": [
+          [
+            "La modernisation peut-elle être progressive ?",
+            "Oui. Nous utilisons le modèle strangler pour moderniser par étapes, sans big bang."
+          ]
+        ]
+      },
+      "data-intelligence": {
+        "name": "Data intelligence",
+        "summary": "Plateformes de données modernes, analytique et tableaux de bord qui transforment les données opérationnelles en décisions.",
+        "challenges": [
+          "Des données enfermées dans des silos",
+          "Des indicateurs contradictoires entre équipes",
+          "Des cycles de reporting lents"
+        ],
+        "offerings": [
+          [
+            "Ingénierie de plateforme de données",
+            "Conception de lakehouse et d’entrepôt dans le cloud."
+          ],
+          [
+            "Analytique & BI",
+            "Tableaux de bord de direction et opérationnels."
+          ],
+          [
+            "Gouvernance des données",
+            "Qualité, traçabilité et contrôle d’accès."
+          ]
+        ],
+        "faq": [
+          [
+            "Quels outils BI prenez-vous en charge ?",
+            "Power BI, QuickSight, Oracle Analytics et d’autres."
+          ]
+        ]
+      },
+      "quality-engineering": {
+        "name": "Tests & qualité logicielle",
+        "summary": "Services de test certifiés ISTQB Gold – automatisation, tests de performance et de sécurité sur tout le cycle de vie.",
+        "challenges": [
+          "Des versions retardées par les tests manuels",
+          "Des anomalies en production sur des systèmes critiques",
+          "Aucun filet de sécurité de non-régression pour les mises à niveau"
+        ],
+        "offerings": [
+          [
+            "Automatisation des tests",
+            "Conception de frameworks et suites de non-régression automatisées."
+          ],
+          [
+            "Tests de performance",
+            "Tests de charge et de stress pour les pics d’activité."
+          ],
+          [
+            "Automatisation des tests supply chain",
+            "Suites Cycle Labs pour WMS et WFM."
+          ],
+          [
+            "CoE Testing",
+            "Centre d’excellence dédié à la qualité logicielle."
+          ]
+        ],
+        "faq": [
+          [
+            "Vos testeurs sont-ils certifiés ?",
+            "Delaplex est une entreprise certifiée ISTQB Gold."
+          ]
+        ]
+      },
+      "process-automation": {
+        "name": "Automatisation des processus & DevOps",
+        "summary": "Automatisez workflows et chaînes de livraison logicielle pour livrer plus vite avec moins d’erreurs.",
+        "challenges": [
+          "Des processus back-office manuels et sujets aux erreurs",
+          "Des déploiements lents et risqués",
+          "Une observabilité limitée"
+        ],
+        "offerings": [
+          [
+            "Automatisation des workflows",
+            "RPA et automatisation low-code des tâches répétitives."
+          ],
+          [
+            "CI/CD & DevOps",
+            "Pipelines, infrastructure as code et automatisation des releases."
+          ],
+          [
+            "Observabilité",
+            "Supervision et alertes pour les applications critiques."
+          ]
+        ],
+        "faq": [
+          [
+            "Prenez-vous en charge Azure DevOps et GitHub ?",
+            "Oui, ainsi que les outils natifs AWS."
+          ]
+        ]
+      },
+      "cloud-services": {
+        "name": "Services cloud",
+        "summary": "Stratégie cloud, migration et FinOps sur Azure et AWS, sécurité intégrée.",
+        "challenges": [
+          "Des dépenses cloud non maîtrisées",
+          "Des lacunes de sécurité et de conformité",
+          "La complexité hybride"
+        ],
+        "offerings": [
+          [
+            "Stratégie cloud & landing zones",
+            "Des fondations sécurisées alignées sur vos politiques."
+          ],
+          [
+            "Migration",
+            "Migration des workloads avec un minimum d’interruption."
+          ],
+          [
+            "FinOps",
+            "Visibilité et optimisation des coûts."
+          ]
+        ],
+        "faq": [
+          [
+            "Quels clouds prenez-vous en charge ?",
+            "Microsoft Azure, AWS et Oracle Cloud."
+          ]
+        ]
+      },
+      "integration-hosting": {
+        "name": "Développement & hébergement d’intégrations",
+        "summary": "Concevez, développez et hébergez les intégrations qui relient WMS, WFM, ERP et systèmes partenaires.",
+        "challenges": [
+          "Des interfaces point à point fragiles",
+          "Aucune supervision des flux critiques",
+          "Des mises à niveau éditeurs qui cassent les intégrations"
+        ],
+        "offerings": [
+          [
+            "Architecture d’intégration",
+            "Modèles API et événementiels."
+          ],
+          [
+            "Hébergement managé",
+            "Exécution supervisée des intégrations avec SLA."
+          ],
+          [
+            "Intégration des partenaires",
+            "Connexion EDI et API avec fournisseurs et transporteurs."
+          ]
+        ],
+        "faq": [
+          [
+            "Proposez-vous des SLA ?",
+            "Oui, l’hébergement managé est assorti de SLA définis."
+          ]
+        ]
+      },
+      "it-helpdesk": {
+        "name": "Helpdesk & support IT",
+        "summary": "Helpdesk multi-niveaux et support applicatif en continu, suivant le soleil.",
+        "challenges": [
+          "Des arrêts en magasin et en entrepôt",
+          "Une IT interne surchargée",
+          "Une qualité de support inégale"
+        ],
+        "offerings": [
+          [
+            "Support N1–N3",
+            "Support à plusieurs niveaux pour utilisateurs et applications."
+          ],
+          [
+            "Gestion applicative",
+            "Support continu des applications WMS, WFM et sur mesure."
+          ],
+          [
+            "Couverture 24/7",
+            "Modèle mondial « follow the sun »."
+          ]
+        ],
+        "faq": [
+          [
+            "Un support 24/7 est-il disponible ?",
+            "Oui, grâce à notre modèle de delivery entre les États-Unis et l’Inde."
+          ]
+        ]
+      },
+      "micro-data-centers": {
+        "name": "Micro data centers & 5G FWA",
+        "summary": "Infrastructure edge et accès sans fil fixe pour magasins, entrepôts et sites isolés.",
+        "challenges": [
+          "Une connectivité peu fiable des sites",
+          "La latence pour l’automatisation et l’IA en périphérie",
+          "Le coût élevé des liaisons traditionnelles"
+        ],
+        "offerings": [
+          [
+            "Conception de micro data centers",
+            "Calcul edge pour la résilience locale."
+          ],
+          [
+            "Accès sans fil fixe 5G",
+            "Connectivité principale ou de secours déployée rapidement."
+          ],
+          [
+            "Exploitation edge",
+            "Supervision et maintenance à distance."
+          ]
+        ],
+        "faq": [
+          [
+            "La 5G FWA peut-elle servir de lien de secours ?",
+            "Oui, elle est souvent déployée en secours pour les sites critiques."
+          ]
+        ]
+      }
+    },
+    "industries": {
+      "retail": {
+        "name": "Distribution",
+        "blurb": "Opérations magasin, effectifs, merchandising et fulfilment pour l’alimentaire, la proximité et le commerce spécialisé."
+      },
+      "logistics": {
+        "name": "Logistique & 3PL",
+        "blurb": "Systèmes d’entrepôt multi-clients, automatisation et intégration pour les prestataires logistiques."
+      },
+      "manufacturing": {
+        "name": "Industrie",
+        "blurb": "Opérations connectées de l’usine à l’entrepôt, intégration MES et qualité logicielle."
+      },
+      "food-service": {
+        "name": "Restauration",
+        "blurb": "Gestion du personnel et des stocks pilotée par la demande pour la restauration et la distribution alimentaire."
+      },
+      "healthcare": {
+        "name": "Santé",
+        "blurb": "Ingénierie, données et gestion des effectifs conformes HIPAA pour les établissements de santé."
+      },
+      "fintech": {
+        "name": "Fintech",
+        "blurb": "Ingénierie produit sécurisée, qualité et cloud pour les services financiers."
+      },
+      "communications": {
+        "name": "Télécoms & médias",
+        "blurb": "Modernisation des plateformes et infrastructure 5G pour les télécoms et l’audiovisuel."
+      },
+      "energy": {
+        "name": "Énergie",
+        "blurb": "Effectifs terrain, infrastructure edge et analytique pour les opérateurs énergétiques."
+      }
+    },
+    "insights": {
+      "gpm-blue-yonder-wfm": {
+        "title": "Planification avancée dans 1 400 magasins de proximité avec Blue Yonder WFM",
+        "summary": "GPM Investments, en partenariat avec Delaplex, a déployé une solution avancée Blue Yonder Workforce Management sur 1 400 sites – incluant les modules de planification et de retail corporate planner – pour améliorer la gestion du personnel, l’efficacité opérationnelle et le soutien à sa croissance.",
+        "metrics": [
+          {
+            "label": "magasins déployés"
+          },
+          {
+            "label": "modules : planification + corporate planner"
+          },
+          {
+            "label": "modèle de main-d’œuvre unifié"
+          }
+        ],
+        "challenge": "Une croissance rapide par acquisitions avait laissé GPM avec des pratiques de planification hétérogènes et une faible visibilité sur la masse salariale d’un vaste réseau de magasins de proximité.",
+        "solution": "Delaplex a conçu et déployé Blue Yonder WFM avec planification avancée et retail corporate planner, par vagues successives, avec formation intégrée et hypercare.",
+        "results": "Un standard de planification unique piloté par la demande sur tout le réseau, et une planification centrale du personnel qui accompagne la croissance."
+      },
+      "wms-saas-migration-3pl": {
+        "title": "Migration WMS SaaS sans interruption pour un 3PL multi-clients",
+        "summary": "Mise à niveau de 12 centres de distribution vers une version cloud du WMS, avec tests de non-régression automatisés et un playbook de bascule reproductible.",
+        "client": "3PL nord-américain",
+        "metrics": [
+          {
+            "label": "CD migrés"
+          },
+          {
+            "label": "heures d’arrêt imprévu"
+          },
+          {
+            "label": "tests de non-régression automatisés"
+          }
+        ],
+        "challenge": "Des années de personnalisations rendaient les mises à niveau risquées et coûteuses, retardant l’accès aux nouvelles fonctionnalités.",
+        "solution": "Rationalisation des personnalisations, automatisation des tests avec Cycle Labs et bascules par vagues.",
+        "results": "Tous les sites sur la version SaaS, avec une non-régression automatisée pour les futures mises à jour."
+      },
+      "grocer-planogram-ai": {
+        "title": "Des planogrammes assistés par l’IA aident un distributeur alimentaire régional à faire face aux droits de douane",
+        "summary": "Une planification d’espace par scénarios, intégrée aux données de coûts et de disponibilité, pour replanifier les catégories en quelques jours.",
+        "client": "Distributeur alimentaire régional (États-Unis)",
+        "metrics": [
+          {
+            "label": "réimplantations plus rapides"
+          },
+          {
+            "label": "magasins concernés"
+          },
+          {
+            "label": "source unique pour l’espace"
+          }
+        ],
+        "challenge": "Des planogrammes figés ne pouvaient pas réagir aux brusques variations des prix fournisseurs.",
+        "solution": "Intégration des données, modélisation de scénarios et recommandations d’IA sur les outils existants.",
+        "results": "Des décisions catégorie plus rapides et fondées sur les données dans tout le réseau."
+      },
+      "manufacturer-app-modernization": {
+        "title": "Modernisation d’une plateforme de commandes historique pour un industriel mondial",
+        "summary": "Ré-architecture progressive d’une plateforme de commandes monolithique vers des services cloud-native et des API.",
+        "client": "Industriel mondial",
+        "metrics": [
+          {
+            "label": "coût d’exploitation en moins"
+          },
+          {
+            "label": "fréquence de livraison"
+          },
+          {
+            "label": "mois de programme par phases"
+          }
+        ],
+        "challenge": "Un monolithe freinait chaque évolution et dépendait de compétences rares.",
+        "solution": "Modernisation selon le modèle strangler sur Azure avec exposition par API.",
+        "results": "Des livraisons plus rapides et des coûts d’infrastructure réduits."
+      },
+      "wp-ai-ready-warehouse": {
+        "title": "L’entrepôt prêt pour l’IA : une feuille de route pratique pour les responsables des opérations",
+        "summary": "Comment séquencer les investissements en données, systèmes et automatisation pour que l’IA produise des résultats mesurables en entrepôt.",
+        "inside": [
+          "Un modèle de maturité IA en cinq étapes pour la distribution",
+          "Où l’IA est rentable en premier : adressage, main-d’œuvre, exceptions",
+          "Les fondations de données dont votre WMS a besoin",
+          "Un modèle de feuille de route sur 12 mois"
+        ]
+      },
+      "wp-workforce-2027": {
+        "title": "Gestion des effectifs 2027 : du planning au travail connecté",
+        "summary": "Pourquoi les distributeurs de référence relient intégration, planification, tâches et paie dans un même système.",
+        "inside": [
+          "La courbe de maturité du travail connecté",
+          "Tendances de conformité en planification prévisible",
+          "Benchmarks d’engagement des équipes terrain",
+          "Grille de business case"
+        ]
+      },
+      "wp-modernization-playbook": {
+        "title": "Playbook de modernisation applicative pour les systèmes supply chain",
+        "summary": "Des modèles pour moderniser les systèmes proches du WMS et sur mesure sans perturber les opérations.",
+        "inside": [
+          "Rehost, refactor, rebuild : un cadre de décision",
+          "La modernisation par l’intégration",
+          "Les tests comme filet de sécurité",
+          "Exemples concrets"
+        ]
+      },
+      "rp-ai-readiness-index": {
+        "title": "Indice de maturité IA : supply chain & distribution",
+        "summary": "Un cadre d’auto-évaluation et un benchmark pour les organisations qui envisagent l’IA dans leurs opérations.",
+        "inside": [
+          "Dimensions de maturité : données, plateformes, personnes, gouvernance",
+          "Niveaux de référence",
+          "Matrice de priorisation"
+        ]
+      },
+      "art-connected-warehouse": {
+        "title": "Pourquoi les entrepôts connectés surpassent l’optimisation tâche par tâche",
+        "summary": "Améliorer la performance d’un entrepôt ne se résume pas à exécuter chaque tâche plus vite. Il faut connecter systèmes, personnes et décisions.",
+        "quote": "Des opérations connectées surpassent des silos optimisés."
+      },
+      "art-modern-dc": {
+        "title": "Au cœur du centre de distribution moderne : systèmes, robots et équipes",
+        "summary": "Entrez dans presque n’importe quel centre de distribution moderne et vous verrez les opérations évoluer rapidement. Voici ce qui change.",
+        "quote": "Des opérations connectées surpassent des silos optimisés."
+      },
+      "art-modex-2026": {
+        "title": "MODEX 2026 : un plan grandeur nature des supply chains de nouvelle génération",
+        "summary": "Plus de 50 000 visiteurs et 1 100 fournisseurs de solutions – nos enseignements pour les responsables des opérations.",
+        "quote": "Des opérations connectées surpassent des silos optimisés."
+      },
+      "art-manifest-2026": {
+        "title": "Manifest 2026 : 7 leçons qui façonnent l’avenir de la supply chain",
+        "summary": "Sept enseignements de Manifest 2026 sur l’IA, la résilience et la technologie logistique.",
+        "quote": "Des opérations connectées surpassent des silos optimisés."
+      },
+      "art-tariff-category": {
+        "title": "Droits de douane et category management piloté par l’IA",
+        "summary": "Comment les distributeurs peuvent rester compétitifs face aux droits de douane grâce au category management piloté par l’IA.",
+        "quote": "Des opérations connectées surpassent des silos optimisés."
+      },
+      "art-planogram": {
+        "title": "Repenser les planogrammes pour un commerce agile",
+        "summary": "Les systèmes de planogrammes traditionnels ont été conçus pour la stabilité. Le commerce d’aujourd’hui exige de l’agilité.",
+        "quote": "Des opérations connectées surpassent des silos optimisés."
+      },
+      "art-continuous-testing": {
+        "title": "Vitesse et précision : le business case des tests continus",
+        "summary": "Les tests continus garantissent qualité, évolutivité et adaptabilité – une pratique essentielle pour l’entreprise.",
+        "quote": "Des opérations connectées surpassent des silos optimisés."
+      },
+      "web-wfm-compliance": {
+        "title": "À la demande : la conformité en planification prévisible sans tableur",
+        "summary": "Une session de 45 minutes avec notre équipe WFM sur la configuration et le suivi de la conformité sociale.",
+        "quote": "Des opérations connectées surpassent des silos optimisés."
+      }
+    },
+    "events": {
+      "oracle-ai-world-2026": {
+        "title": "Retrouvez Delaplex à Oracle AI World 2026",
+        "sub": "Découvrez comment l’IA et le cloud façonnent la prochaine ère des affaires.",
+        "date": "16–19 mars 2026",
+        "loc": "Las Vegas, États-Unis",
+        "cta": "S’inscrire"
+      },
+      "sc-tech-summit-2026": {
+        "title": "Supply Chain Technology Summit",
+        "sub": "Rencontrez les leaders du secteur et découvrez des supply chains plus intelligentes et connectées.",
+        "date": "22–23 avril 2026",
+        "loc": "Chicago, États-Unis",
+        "cta": "Voir l’événement"
+      },
+      "webinar-series-2026": {
+        "title": "Cycle de webinaires Delaplex",
+        "sub": "Des échanges concrets avec nos experts sur la transformation numérique et les technologies émergentes.",
+        "date": "14 mai 2026",
+        "loc": "Événement en ligne",
+        "cta": "Réserver ma place"
+      }
+    },
+    "offices": {
+      "atl": {
+        "country": "États-Unis",
+        "role": "Siège mondial"
+      },
+      "ngp-ro": {
+        "country": "Inde",
+        "role": "Siège social · IDC I"
+      },
+      "ngp": {
+        "country": "Inde",
+        "role": "Centre de développement"
+      },
+      "pune": {
+        "country": "Inde",
+        "role": "Centre de développement"
+      },
+      "hyd": {
+        "country": "Inde",
+        "role": "Centre de développement"
+      },
+      "blr": {
+        "country": "Inde",
+        "role": "Centre de développement"
+      }
+    }
+  },
+  "singletons": {
+    "settings": {
+      "metaDescription": "Delaplex associe expertise supply chain, ingénierie d’entreprise et IA pour améliorer les opérations d’entrepôt et de main-d’œuvre, moderniser les systèmes et transformer la stratégie en résultats mesurables.",
+      "header": {
+        "utilLinks": [
+          {
+            "label": "Actualités & événements"
+          },
+          {
+            "label": "Carrières"
+          },
+          {}
+        ],
+        "servicesIntro": "Des expertises pensées pour des opérations complexes.",
+        "industriesIntro": "Une expertise métier là où les opérations sont complexes.",
+        "insightsIntro": "Études, cas clients et points de vue.",
+        "insightsLinks": [
+          {
+            "label": "Études de cas & témoignages",
+            "sub": "Des résultats clients mesurés"
+          },
+          {
+            "label": "Livres blancs",
+            "sub": "Études approfondies à télécharger"
+          },
+          {
+            "label": "Rapports & benchmarks",
+            "sub": "Indices et cadres de référence"
+          },
+          {
+            "label": "Articles",
+            "sub": "Points de vue de nos practices"
+          },
+          {
+            "label": "Webinaires",
+            "sub": "Sessions à la demande"
+          },
+          {
+            "label": "Évaluer votre maturité IA",
+            "sub": "Diagnostic gratuit en 10 minutes"
+          }
+        ],
+        "aboutIntro": "Partenaire technologique de marques mondiales depuis 2008.",
+        "aboutLinks": [
+          {
+            "label": "Qui sommes-nous"
+          },
+          {
+            "label": "Centres d’excellence"
+          },
+          {
+            "label": "Partenaires & alliances"
+          },
+          {
+            "label": "Relations investisseurs"
+          },
+          {
+            "label": "Prix & distinctions"
+          },
+          {
+            "label": "Certifications & sécurité"
+          },
+          {
+            "label": "Carrières"
+          },
+          {
+            "label": "Implantations"
+          }
+        ],
+        "aboutFeatureTitle": "Construisez l’avenir avec nos équipes internationales."
+      },
+      "footer": {
+        "copyright": "© 2026 Delaplex, Inc. Tous droits réservés.",
+        "legalLinks": [
+          {
+            "label": "Confidentialité"
+          },
+          {
+            "label": "Cookies"
+          },
+          {
+            "label": "Conditions"
+          },
+          {
+            "label": "Accessibilité"
+          },
+          {
+            "label": "Déclaration sur l’esclavage moderne"
+          }
+        ]
+      }
+    },
+    "home": {
+      "why": [
+        {
+          "eyebrow": "Expertise métier",
+          "title": "Plus de 18 ans de supply chain",
+          "body": "Plus de 18 ans d’expérience supply chain au service de projets entrepôt et effectifs – de l’évaluation des logiciels à l’amélioration des systèmes existants au quotidien."
+        },
+        {
+          "eyebrow": "Partenariat",
+          "title": "Une collaboration directe et réactive",
+          "body": "Une communication directe, un support réactif et une collaboration étroite ont construit des relations durables et une satisfaction client constante."
+        },
+        {
+          "eyebrow": "Ingénierie",
+          "title": "De l’architecture à l’IA",
+          "body": "Développement logiciel, architecture d’entreprise, cloud, intégration, qualité et IA – conçus autour de vos exigences, de vos systèmes et de la performance à long terme."
+        },
+        {
+          "eyebrow": "Delivery",
+          "title": "Des équipes pluridisciplinaires",
+          "body": "Des équipes expérimentées aux responsabilités claires, avec des revues régulières et une communication transparente, pilotent des projets complexes de la planification à la mise en œuvre."
+        },
+        {
+          "eyebrow": "Continuité",
+          "title": "Un support qui s’adapte",
+          "body": "Nous aidons vos équipes à exploiter et améliorer ce que nous déployons, en adaptant workflows et intégrations à l’évolution des volumes, processus et priorités."
+        },
+        {
+          "eyebrow": "Assurance",
+          "title": "Certifiés & sécurisés",
+          "body": "Certifiés ISO 9001:2015 et ISO 27001, conformes HIPAA, avec une practice de test certifiée ISTQB Gold."
+        }
+      ]
+    },
+    "pages": {
+      "services": {
+        "eyebrow": "Services",
+        "title": "Des expertises pour des opérations connectées.",
+        "lede": "Améliorez la façon dont le travail est fait, construisez et connectez les systèmes qui le soutiennent, et priorisez les investissements qui comptent, grâce à {count} expertises spécialisées."
+      },
+      "insights": {
+        "eyebrow": "Perspectives",
+        "title": "Des idées qui font avancer les opérations.",
+        "lede": "Études de cas, livres blancs, recherches et points de vue de nos practices supply chain, effectifs et ingénierie."
+      },
+      "industries": {
+        "eyebrow": "Secteurs",
+        "title": "Une expertise métier là où les opérations sont complexes.",
+        "lede": "Nos centres d’excellence associent expertise des plateformes et connaissance sectorielle, pour des solutions adaptées à votre fonctionnement réel."
+      },
+      "careers": {
+        "eyebrow": "Carrières",
+        "title": "Construisez l’avenir avec nous.",
+        "lede": "Rejoignez des équipes pluridisciplinaires aux États-Unis et en Inde pour résoudre des problèmes complexes pour des marques mondiales.",
+        "rolesLede": "Découvrez nos offres actuelles dans toutes nos practices."
+      },
+      "ai": {
+        "eyebrow": "Diagnostic gratuit",
+        "title": "Évaluez votre maturité IA.",
+        "lede": "Cinq questions. Un score indicatif immédiat. Un spécialiste vous recontacte avec une feuille de route personnalisée."
+      }
+    },
+    "about": {
+      "hero": {
+        "eyebrow": "Depuis 2008",
+        "title": "Conseil et services technologiques pour les entreprises.",
+        "lede": "Nous aidons les entreprises à accélérer leur croissance grâce à des solutions technologiques à fort impact, en co-créant des solutions transformantes avec des marques mondiales."
+      },
+      "story": {
+        "eyebrow": "Notre histoire",
+        "title": "Profondeur d’ingénierie et vision métier stratégique.",
+        "body": "Fondée en 2008 par une équipe d’entrepreneurs partageant la même vision, Delaplex est un partenaire technologique de confiance pour les start-up comme pour les grandes entreprises. En combinant expertise d’ingénierie, vision stratégique et connaissance métier, nous résolvons des défis complexes, modernisons les systèmes et livrons des solutions numériques à fort impact."
+      },
+      "coe": {
+        "eyebrow": "Centres d’excellence",
+        "title": "Des pôles de ressources et de savoir hautement spécialisés.",
+        "lede": "Chaque CoE est conçu autour d’un domaine métier clé et réunit des spécialistes UX, développement, sécurité, intégration, test et analytique.",
+        "items": [
+          "Logistique supply chain",
+          "Opérations magasin",
+          "Gestion d’entrepôt",
+          "Gestion des effectifs",
+          "Tests"
+        ]
+      },
+      "stats": [
+        {
+          "label": "Taux de fidélisation client"
+        },
+        {
+          "label": "Collaborateurs titulaires d’au moins une licence"
+        },
+        {
+          "label": "Clients depuis plus de 4 ans"
+        },
+        {
+          "label": "Collaborateurs avec plus de 5 ans d’expérience"
+        }
+      ],
+      "statsNote": "Chiffres à confirmer avec Delaplex avant publication",
+      "security": {
+        "eyebrow": "Sécurité de l’information",
+        "title": "Un partenaire responsable et sûr.",
+        "lede": "Des politiques, procédures et normes de sécurité strictes sont intégrées à chaque fonction de l’entreprise – planification, développement, exploitation, administration, ventes et marketing.",
+        "items": [
+          {
+            "desc": "Management de la qualité vérifié par un organisme tiers qualifié."
+          },
+          {
+            "desc": "Sécurité de l’information couvrant personnes, processus et technologie."
+          },
+          {
+            "desc": "Sites de développement vérifiés conformes HIPAA."
+          },
+          {
+            "desc": "Compétence en test logiciel certifiée Gold."
+          }
+        ]
+      },
+      "partners": {
+        "eyebrow": "Partenaires",
+        "title": "Partenariats mondiaux & alliances stratégiques.",
+        "lede": "Une expertise approfondie avec des leaders du secteur qui fournissent les technologies, outils et solutions de développement les plus récents."
+      },
+      "cta": {
+        "title": "Travaillez avec nous, ou pour nous.",
+        "sub": "Collaborez avec nos équipes aux États-Unis et en Inde, ou construisez votre carrière chez Delaplex."
+      }
+    },
+    "contact": {
+      "hero": {
+        "eyebrow": "Votre transformation",
+        "title": "Planifiez votre appel stratégique gratuit.",
+        "lede": "Sans frais. Sans engagement. Uniquement des recommandations concrètes."
+      },
+      "steps": [
+        {
+          "title": "Consultation gratuite",
+          "desc": "Nous évaluons vos systèmes actuels, comprenons vos objectifs et identifions les opportunités de modernisation et de maturité IA."
+        },
+        {
+          "title": "Feuille de route sur mesure",
+          "desc": "Une feuille de route adaptée : opportunités de modernisation, priorités IA et résultats mesurables."
+        },
+        {
+          "title": "Lancement",
+          "desc": "Un diagnostic ciblé et un plan d’exécution, menés avec votre équipe."
+        }
+      ],
+      "formTitle": "Écrivez-nous ou planifiez un rendez-vous",
+      "lines": [
+        {
+          "label": "Ventes"
+        },
+        {
+          "label": "Informations"
+        },
+        {
+          "label": "Support technique"
+        }
+      ],
+      "locations": {
+        "eyebrow": "Implantations",
+        "title": "Siège & centres de développement.",
+        "lede": "Certifié ISO 9001:2015 · Conforme HIPAA · Certifié ISO 27001:2013"
+      }
+    },
+    "ai": {
+      "questions": [
+        {
+          "q": "Quelle est l’accessibilité de vos données opérationnelles (WMS, WFM, ERP) ?",
+          "options": [
+            "En silos / manuelles",
+            "Partiellement intégrées",
+            "Centralisées & gouvernées"
+          ]
+        },
+        {
+          "q": "Comment vos prévisions et plans sont-ils produits aujourd’hui ?",
+          "options": [
+            "Tableurs",
+            "Sur une plateforme",
+            "Automatisés par ML"
+          ]
+        },
+        {
+          "q": "Disposez-vous d’une infrastructure de données cloud ?",
+          "options": [
+            "Non",
+            "En cours",
+            "Oui, à grande échelle"
+          ]
+        },
+        {
+          "q": "L’IA bénéficie-t-elle d’un sponsor à la direction ?",
+          "options": [
+            "Pas encore",
+            "En exploration",
+            "Feuille de route financée"
+          ]
+        },
+        {
+          "q": "Quelle est la maturité de votre gouvernance et sécurité IA ?",
+          "options": [
+            "Aucune",
+            "Politiques rédigées",
+            "Contrôles opérationnels"
+          ]
+        }
+      ],
+      "bands": [
+        {
+          "title": "Fondations",
+          "desc": "Concentrez-vous sur l’intégration des données et un backlog de cas d’usage priorisé avant d’investir dans des modèles."
+        },
+        {
+          "title": "Émergent",
+          "desc": "Vous êtes prêt pour des pilotes ciblés – prévision, optimisation du personnel ou gestion des exceptions."
+        },
+        {
+          "title": "Avancé",
+          "desc": "Déployez l’IA à l’échelle avec MLOps, agents et gouvernance."
+        }
+      ]
+    },
+    "awardsPage": {
+      "hero": {
+        "eyebrow": "Prix & distinctions",
+        "title": "Reconnus pour notre expertise, notre service et notre leadership.",
+        "lede": "Prix du secteur, distinctions de nos dirigeants et certifications qui fondent la façon dont Delaplex accompagne ses clients."
+      }
+    },
+    "investors": {
+      "hero": {
+        "eyebrow": "Relations investisseurs",
+        "title": "Delaplex Limited : informations investisseurs.",
+        "lede": "Résultats financiers, rapports annuels, assemblées, gouvernance et publications de Delaplex Limited, cotée sur la plateforme NSE Emerge."
+      }
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "hero": {
+    "eyebrow": "AI readiness assessment",
+    "title": "Is your organization ready for AI transformation?",
+    "lede": "Invest 5 minutes rating six dimensions to evaluate your AI maturity and identify your next strategic moves. Get an instant score and a personalized report."
+  },
+  "stats": [
+    { "value": "13%", "label": "of global enterprises are fully AI-ready" },
+    { "value": "98%", "label": "of global enterprises show urgency to deploy AI" },
+    { "value": "92%", "label": "of companies plan to increase AI investment" }
+  ],
+  "statsNote": "Industry research, as cited on delaplex.com.",
+  "intro": {
+    "title": "Evaluate your AI readiness.",
+    "lede": "Adjust the sliders based on your organization’s current position. 1 = just starting, 5 = fully mature. Your score updates as you go."
+  },
+  "dimensions": [
+    {
+      "key": "strategy", "label": "Strategy & Business Alignment",
+      "question": "How clearly defined and aligned is your AI strategy with overall business goals?",
+      "low": "No clear AI strategy", "high": "AI embedded in business decisions",
+      "adviceLow": "AI interest is not yet anchored to business goals. Agree on two or three outcomes that matter — service levels, cost-to-serve, working capital — and name an executive sponsor who owns AI value, not just AI projects.",
+      "adviceMid": "Direction exists but is not yet tied to measurable KPIs. Build a prioritized use-case portfolio scored on value and feasibility, give each use case a business owner, and review progress in your normal performance meetings.",
+      "adviceHigh": "AI is part of how decisions are made. Keep the portfolio fresh, fund AI as a capability rather than a series of projects, and look for differentiating uses that competitors cannot easily copy."
+    },
+    {
+      "key": "data", "label": "Data Readiness",
+      "question": "How mature and accessible is your data infrastructure for AI initiatives?",
+      "low": "Fragmented data", "high": "Unified, AI-ready data",
+      "adviceLow": "Data sits in disconnected systems and spreadsheets. Start with master data ownership for items, locations, customers and employees, and capture transactional data at the level of detail decisions need.",
+      "adviceMid": "Core data is available but integration and quality vary. Create a governed data platform that combines operational sources within hours, measure data quality at source, and document data contracts between systems.",
+      "adviceHigh": "Data is unified and trusted. Extend it with real-time event streams, feature stores and data products that teams can reuse across AI use cases."
+    },
+    {
+      "key": "technology", "label": "Technology Readiness",
+      "question": "How modern and scalable is your technology stack for AI deployment?",
+      "low": "Legacy systems", "high": "Scalable AI-ready architecture",
+      "adviceLow": "Legacy platforms limit what AI can act on. Map critical systems and integrations, prioritize the ones that block AI (no APIs, no events, end-of-life hosting) and plan their modernization.",
+      "adviceMid": "The stack can support pilots but not yet scale. Introduce an integration layer with monitored APIs, a cloud environment for data engineering and model deployment, and automated testing around key flows.",
+      "adviceHigh": "Your architecture is AI-ready. Standardize MLOps, add guardrails for agents and generative AI, and optimize cost and performance as usage grows."
+    },
+    {
+      "key": "adoption", "label": "AI Adoption & Use Cases",
+      "question": "How broadly is AI being adopted and applied across your business functions?",
+      "low": "Experimental", "high": "Scaled across functions",
+      "adviceLow": "AI is limited to experiments. Choose one high-value, high-feasibility use case — such as demand sensing, labor forecasting or document automation — and take it to production with a clear success measure.",
+      "adviceMid": "Some use cases are live. Reuse what works: common data, deployment pipelines and change approaches, so each new use case is faster and cheaper than the last.",
+      "adviceHigh": "AI is scaled across functions. Track value consistently across the portfolio, retire models that no longer pay back, and explore agentic workflows where decisions can be safely automated."
+    },
+    {
+      "key": "process", "label": "Process Maturity",
+      "question": "How well are your workflows optimized and automated with AI capabilities?",
+      "low": "Manual workflows", "high": "Intelligent automation",
+      "adviceLow": "Workflows are largely manual. Document the key processes, standardize them and automate the repetitive steps first — AI adds most value to processes that are already stable and measured.",
+      "adviceMid": "Processes are defined but AI insights are not yet embedded. Design how each prediction will be acted on — who receives it, in which system, and what the expected response is — so recommendations change outcomes.",
+      "adviceHigh": "AI is built into workflows. Move from recommendations to automated actions within defined guardrails, and use outcomes to continuously improve models and processes."
+    },
+    {
+      "key": "people", "label": "People & Culture",
+      "question": "How AI-literate and culture-ready is your workforce?",
+      "low": "Low awareness", "high": "AI-driven culture",
+      "adviceLow": "Awareness and skills are limited. Run AI literacy sessions for leaders and frontline managers, set clear rules for responsible use, and identify champions in each function.",
+      "adviceMid": "Pockets of capability exist. Build cross-functional teams that pair domain experts with data and engineering skills, and invest in change management so new tools are adopted, not bypassed.",
+      "adviceHigh": "AI is part of the culture. Keep developing skills, share wins openly and make responsible AI everyone’s responsibility."
+    }
+  ],
+  "levels": [
+    {
+      "name": "Exploring", "upTo": 1.8,
+      "summary": "Establish foundational clarity. Define where AI can create real business value before investing in tools.",
+      "delaplex": "We help you identify high-impact AI opportunities, assess your current landscape, and define a clear, business-aligned AI starting point.",
+      "roadmap90": "Run an AI readiness workshop, agree business outcomes and shortlist three to five use cases with owners.",
+      "roadmap6": "Close the most critical data and integration gaps for the top use case and prepare a production pilot.",
+      "roadmap12": "Deliver the first AI use case in production and use the results to fund a broader roadmap."
+    },
+    {
+      "name": "Experimenting", "upTo": 2.6,
+      "summary": "Move from curiosity to direction. Prioritize use cases and validate AI through focused pilot initiatives.",
+      "delaplex": "We design and execute targeted AI pilots, helping you test feasibility, measure impact, and build confidence for broader adoption.",
+      "roadmap90": "Prioritize use cases on value and feasibility and select one or two pilots with measurable success criteria.",
+      "roadmap6": "Run pilots in production conditions with real users, and put basic AI governance and data ownership in place.",
+      "roadmap12": "Scale the proven pilots, establish a repeatable delivery approach and a shared data platform."
+    },
+    {
+      "name": "Operationalizing", "upTo": 3.4,
+      "summary": "Strengthen your foundation. Focus on scalable architecture, data readiness, and integrating AI into core workflows.",
+      "delaplex": "We enable you to build robust data pipelines, modernize systems, and develop production-ready AI solutions that integrate seamlessly into your operations.",
+      "roadmap90": "Integrate live AI recommendations into the systems people already use and track adoption and impact weekly.",
+      "roadmap6": "Introduce MLOps — versioning, monitoring and retraining — and modernize the integrations that limit scale.",
+      "roadmap12": "Run a managed AI portfolio with common platforms, governance and consistent value reporting."
+    },
+    {
+      "name": "Scaling", "upTo": 4.2,
+      "summary": "Scale with intent. Align AI initiatives with business KPIs and expand adoption across functions.",
+      "delaplex": "We help you operationalize AI at scale, aligning strategy, technology, and processes to drive measurable outcomes across the enterprise.",
+      "roadmap90": "Link every AI initiative to business KPIs and identify the next functions for expansion.",
+      "roadmap6": "Automate proven decisions within guardrails and introduce agentic workflows where risk is low.",
+      "roadmap12": "Optimize the portfolio for value and cost, and build AI into planning and budgeting cycles."
+    },
+    {
+      "name": "Leading", "upTo": 5,
+      "summary": "Lead with innovation. Leverage AI as a competitive advantage to continuously transform and optimize your business.",
+      "delaplex": "We partner with you to drive advanced AI innovation, building intelligent ecosystems, optimizing performance, and unlocking new growth opportunities.",
+      "roadmap90": "Identify differentiating AI opportunities — new services, business models or partner ecosystems.",
+      "roadmap6": "Extend adaptive, self-improving operations across the network with strong governance.",
+      "roadmap12": "Use AI to create new value for customers and partners, and share learnings across the industry."
+    }
+  ],
+  "report": "rp-ai-readiness-index",
+  "whitepaper": "wp-ai-robotics-supply-chain",
+  "cta": {
+    "title": "Turn your score into a roadmap.",
+    "text": "Book a free 30-minute AI strategy call. A Delaplex specialist will walk through your results and the first moves that will make the biggest difference."
+  }
+}
