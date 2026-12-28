@@ -1028,7 +1028,7 @@ app.get(['/contact', '/contact/'], (req, res) => {
   const topic = /^[a-z0-9-]{1,60}$/.test(req.query.topic || '') ? '?topic=' + req.query.topic : '';
   res.redirect(301, '/' + defaultLocale() + '/contact' + topic);
 });
-app.get('/robots.txt', (req, res) => res.type('text/plain').send(`User-agent: *\nDisallow: /admin\nDisallow: /api/\nAllow: /\n\nSitemap: ${origin(req)}/sitemap.xml\n`));
+app.get('/robots.txt', (req, res) => res.type('text/plain').send(`User-agent: *\nAllow: /api/site\nAllow: /api/legal/\nAllow: /api/lp/\nAllow: /api/seo\nDisallow: /admin\nDisallow: /api/\nAllow: /\n\nSitemap: ${origin(req)}/sitemap.xml\n`));
 
 if (fs.existsSync(config.distDir)) {
   app.use(express.static(config.distDir, { index: false, maxAge: '1h' }));

@@ -42,3 +42,17 @@ All 458 old WordPress URLs now 301 to the **clean** new URL (was the `#` URL); 2
 - 34 browser checks: start-up region, direct deep links, old `#/` links (including `?type=` and `#section`), in-site clicks without reload, title and canonical refresh, back/forward, region switch, every main section, 404, admin
 - section links scroll within the page
 - all 458 redirect targets are real pages (200); all 686 old URLs pass on Apache
+
+## Page title fix (28 Dec 2026)
+
+`store-*.js` used to set `document.title` and the meta description from CMS Site settings on **every** page once `/api/site` loaded, which overwrote the per-page title the server sends. Patched so this only happens on the homepage (`/`, `/{locale}/`):
+
+```js
+/^\/(?:[a-z]+-[a-z]{2}\/?)?$/i.test(location.pathname)&&(V.siteTitle&&(document.title=V.siteTitle),V.metaDescription&&…)
+```
+
+The file was renamed `store-DEowUir3.js` → `store-25294973.js` (references updated in `site-*.js`, `admin-*.js`, `index.html`, `admin/index.html`). The old file is kept only so visitors with a cached `site-*.js` don't get a 404; it can be deleted after a week. In the source: run the Site-settings title/description code only for the home route.
+
+## robots.txt (28 Dec 2026)
+
+`/api/site`, `/api/legal/`, `/api/lp/` and `/api/seo` are allowed so Google can render pages; all other `/api/` and `/admin` stay blocked.
