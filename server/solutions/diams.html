@@ -1,0 +1,54 @@
+<style>:host{display:block}
+*{box-sizing:border-box;margin:0;padding:0}
+.dms{font:16px/1.6 Manrope,sans-serif;color:#4A5562;background:#fff}
+h1,h2,h3{font-family:Urbanist,Manrope,sans-serif;color:#0E141B;line-height:1.12}
+h1{font-size:clamp(40px,6vw,76px);color:#fff}h2{font-size:clamp(30px,4vw,46px);margin:8px 0 16px}h3{font-size:22px;margin-bottom:8px}
+.wrap{max-width:1320px;margin:auto;padding:0 clamp(20px,4vw,56px)}
+section{padding:clamp(56px,7vw,96px) 0}.mist{background:#F3F5F7}
+.dark{background:#111820;color:#cfd5db}.dark h2,.dark h3{color:#fff}
+.eyebrow{font:500 12px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--a,#006098)}
+.dark .eyebrow{color:#00A8E2}
+a{color:#006098;font-weight:700;text-decoration:none}
+:focus-visible{outline:3px solid #00A8E2;outline-offset:2px}
+
+
+
+
+.btn{display:inline-block;padding:13px 22px;border-radius:6px;background:#00A8E2;color:#0E141B;font-weight:700;border:1.5px solid #00A8E2;cursor:pointer;font-family:inherit;font-size:15px}
+.ghost{background:transparent;color:#fff;border-color:#fff}
+.hero{background:radial-gradient(circle at 85% 20%,#006098 0,transparent 45%),#0E141B;color:#cfd5db;padding-bottom:0}
+.hero p{max-width:640px;font-size:19px;margin:22px 0 30px}.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:72px;border-top:1px solid #ffffff1f}
+.stats div{padding:26px 0}.stats b{display:block;font:800 40px Urbanist,sans-serif;color:#fff}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:36px}
+.pillar,.card{background:#fff;border:1px solid #E2E6EA;border-radius:10px;padding:28px;transition:transform .2s,box-shadow .2s}
+.pillar{border-top:4px solid var(--a)}.pillar:hover,.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #0e141b14}
+.pillar ul{margin:16px 0 20px 18px}
+.tabs{display:flex;gap:8px;margin-top:28px;flex-wrap:wrap}.tabs button{padding:10px 18px;border:1px solid #E2E6EA;background:#fff;border-radius:30px;cursor:pointer;font:700 14px Manrope,sans-serif}
+.tabs button[aria-selected=true]{background:#0E141B;color:#fff}
+.panel{background:#fff;border:1px solid #E2E6EA;border-radius:12px;padding:24px;margin-top:16px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}.kpis div{background:#E6F6FC;border-radius:8px;padding:18px}.kpis b{display:block;font:800 32px Urbanist,sans-serif;color:#0E141B}
+ol.steps{list-style:none;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));margin-top:36px}
+.steps li{border-top:3px solid #00A8E2;padding-top:14px;font:700 19px Urbanist,sans-serif}.steps span{display:block;font:500 12px 'JetBrains Mono',monospace;margin-bottom:6px}
+details{border-bottom:1px solid #E2E6EA;padding:18px 0;max-width:860px}summary{cursor:pointer;font-weight:700;color:#0E141B}details p{margin-top:8px}
+form{display:grid;gap:14px;grid-template-columns:1fr 1fr;max-width:760px;margin-top:28px}
+input,textarea{width:100%;padding:12px;border-radius:6px;border:1px solid #ffffff33;background:#1B2531;color:#fff;font:inherit;margin-top:4px}
+.full{grid-column:1/-1}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}form{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<div class="dms"><section class="hero"><div class="wrap"><span class="eyebrow" style="--a:#00A8E2">Monitor · Maintain · Deploy</span><h1>Every asset,<br>in clear view.</h1>
+<p>DiAMS brings asset monitoring, maintenance, retail sales, location tracking, deployment workflows and registration into one application.</p>
+<div class="ctas"><a class="btn" href="#demo">Request a demo →</a><a class="btn ghost" href="#modules">Explore modules →</a></div>
+<div class="stats"><div><b>7</b>Connected modules</div><div><b>3</b>Role-based views</div><div><b>5</b>Registration steps</div><div><b>5</b>Deployment stages</div></div></div></section>
+<section id="platform"><div class="wrap"><span class="eyebrow">What you can do</span><h2>Three focus areas. One connected operation.</h2><div class="grid"><article class="pillar" style="--a:#00A8E2"><span class="eyebrow">01 · Monitor</span><h3>Know how every asset is doing</h3><p>See fleet status, equipment health and alerts in one view.</p><ul><li>Fleet overview and health index</li><li>Temperature, power and connectivity readings</li><li>Alert feed by severity and location</li></ul><a href="#modules">Explore modules →</a></article><article class="pillar" style="--a:#006098"><span class="eyebrow">02 · Maintain</span><h3>Plan the work before it piles up</h3><p>Organise preventive and follow-up work for your maintenance teams.</p><ul><li>Preventive maintenance schedule</li><li>AMC tickets and retrofit plans</li><li>Reverse logistics</li></ul><a href="#modules">Explore modules →</a></article><article class="pillar" style="--a:#2E8B9A"><span class="eyebrow">03 · Grow</span><h3>Connect assets to retail results</h3><p>Follow store and product-line performance alongside the equipment.</p><ul><li>Sales by product line</li><li>Top stores, stock and sell-through</li><li>Refill and positioning guidance</li></ul><a href="#modules">Explore modules →</a></article></div></div></section>
+<section id="modules" class="mist"><div class="wrap"><span class="eyebrow">Modules</span><h2>Everything your asset teams work with</h2><div class="grid"><article class="card"><h3>Global Dashboard</h3><p>Fleet KPIs, health index and live alerts.</p></article><article class="card"><h3>Maintenance</h3><p>Forecasts, schedules and tickets.</p></article><article class="card"><h3>Retail Sales</h3><p>Store and product-line performance.</p></article><article class="card"><h3>Asset Profile</h3><p>Identity, telemetry, lifecycle and history.</p></article><article class="card"><h3>Geo Tracking</h3><p>Location, geofences and movement history.</p></article><article class="card"><h3>Workflow Kanban</h3><p>New fitting and retrofit pipelines.</p></article><article class="card"><h3>Register Asset</h3><p>A guided five-step setup.</p></article></div></div></section>
+<section><div class="wrap"><span class="eyebrow">Product preview</span><h2>A view for each team</h2><p>Illustrative data, not live results.</p>
+<div class="tabs" role="tablist"><button role="tab" aria-selected="true">Operational</button><button role="tab" aria-selected="false">Maintenance</button><button role="tab" aria-selected="false">Retail Sales</button></div>
+<div class="panel"><div class="kpis"></div></div></div></section>
+<section id="how" class="mist"><div class="wrap"><span class="eyebrow">Onboarding</span><h2>Register an asset in five steps</h2><ol class="steps"><li><span>01</span>Asset details</li><li><span>02</span>Device setup</li><li><span>03</span>Geofencing</li><li><span>04</span>Connectivity</li><li><span>05</span>Review and submit</li></ol></div></section>
+<section class="dark"><div class="wrap"><span class="eyebrow">Deployment</span><h2>Follow each new fitting to sign-off</h2><ol class="steps"><li><span>01</span>Site survey</li><li><span>02</span>Asset dispatch</li><li><span>03</span>Installation</li><li><span>04</span>Commissioning</li><li><span>05</span>Signed off</li></ol></div></section>
+<section id="roles"><div class="wrap"><span class="eyebrow">Built for your role</span><h2>Clarity for every team</h2><div class="grid"><article class="card"><h3>Operational teams</h3><p>Watch the fleet, equipment health, connectivity and regional alerts.</p></article><article class="card"><h3>Maintenance teams</h3><p>Review preventive work, tickets, retrofits and reverse logistics.</p></article><article class="card"><h3>Retail sales teams</h3><p>Track sales, store performance, stock and recommendations.</p></article><article class="card"><h3>Asset administrators</h3><p>Manage asset profiles, device details, geofences and registration.</p></article></div></div></section>
+<section id="faq" class="mist"><div class="wrap"><span class="eyebrow">FAQ</span><h2>Common questions</h2><details><summary>What is DiAMS?</summary><p>DiAMS is Delaplex’s web-based Intelligent Asset Management platform.</p></details><details><summary>Who is it for?</summary><p>Operational, maintenance, retail sales and asset administration teams.</p></details><details><summary>How is a new asset added?</summary><p>A five-step wizard covers asset details, device setup, geofencing, connectivity and review.</p></details><details><summary>Do I need to install anything?</summary><p>DiAMS is a browser-based application.</p></details></div></section>
+<section id="demo" class="dark"><div class="wrap"><span class="eyebrow">Get started</span><h2>Bring us your asset challenge.</h2><p>Tell us what you manage and where it gets difficult.</p>
+<form><label>Name *<input name="name" required></label><label>Work email *<input name="email" type="email" required></label><label>Company *<input name="company" required></label><label>Number of assets<input name="assets" inputmode="numeric"></label><label class="full">Message<textarea name="message" rows="4"></textarea></label><input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px"><label class="full" style="display:flex;gap:10px;align-items:flex-start;font-size:14px"><input type="checkbox" name="consent" required style="width:auto;margin-top:4px"> <span>I agree to Delaplex processing my data per the <a href="/legal/privacy" style="color:inherit;text-decoration:underline">Privacy Policy</a>. I can unsubscribe at any time.</span></label><div class="full"><button class="btn">Request a demo →</button> <p role="status" class="sol-msg"></p></div></form></div></section></div>

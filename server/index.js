@@ -29,6 +29,7 @@ import { markStale as chatIndexStale, search as chatSearch } from './chat-index.
 import { resetOnStart, resetDefaultLogins, writeResetFile } from './reset-logins.js';
 import { imageSources } from './image-credits.js';
 import { resolvePath, headTags, sitemapIndex, regionSitemap, defaultLocale } from './seo.js';
+import { solutionsOn, hostOf, matchSolution, withSolutionsMenu, solutionBody, solutionHead } from './solutions.js';
 
 // First run: load the reference content and create the first admin.
 if (seedContent().seeded) console.log('Seeded CMS with reference content.');
@@ -90,17 +91,29 @@ app.get('/api/health', (req, res) => {
 // Title, description and canonical of one page, for the site to update the head after in-site navigation.
 app.get('/api/seo', (req, res) => {
   const p = String(req.query.path || '/').split('?')[0].slice(0, 300);
+  const sol = solutionsOn(req) && matchSolution(p);
+  if (sol) { res.setHeader('Cache-Control', 'no-cache'); return res.json({ title: sol.title, description: sol.description, canonical: `https://${hostOf(req)}${sol.path}` }); }
   const r = resolvePath(p);
   res.setHeader('Cache-Control', 'public, max-age=60');
   if (r.status !== 200) return res.status(r.status === 301 ? 200 : 404).json(r.status === 301 ? { redirect: r.location } : { error: 'Not found' });
   const base = origin(req);
   res.json({ title: r.title, description: r.description, canonical: base + (r.locale ? r.path : '/' + defaultLocale() + '/') });
 });
+// Solutions pages (preview host only): the page body, placed between the header and footer by /assets/solutions-*.js.
+app.get('/api/solutions/:slug', (req, res) => {
+  const slug = req.params.slug === 'index' ? '' : String(req.params.slug);
+  const page = solutionsOn(req) && matchSolution('/' + defaultLocale() + '/solutions' + (slug ? '/' + slug : ''));
+  if (!page) return res.status(404).json({ error: 'Not found' });
+  res.setHeader('Cache-Control', 'no-cache');
+  res.json({ slug, title: page.title, html: solutionBody(slug) });
+});
 app.get('/api/site', (req, res) => {
   const preview = req.query.preview === '1' && !!currentUser(req);
   res.setHeader('Cache-Control', preview ? 'no-store' : 'public, max-age=30');
   const lang = /^[a-z]{2}$/.test(req.query.lang || '') ? req.query.lang : BASE_LANG;
-  res.json({ ...buildSite({ preview, lang }), tracking: preview ? { vendors: {}, cookies: [] } : publicTracking(), chat: preview ? { enabled: false } : publicChat() });
+  const site = buildSite({ preview, lang });
+  if (solutionsOn(req)) site.navigation = withSolutionsMenu(site.navigation);
+  res.json({ ...site, tracking: preview ? { vendors: {}, cookies: [] } : publicTracking(), chat: preview ? { enabled: false } : publicChat() });
 });
 
 // Event meeting request (separate from leads): stored in event_requests, sent to the event's own recipients.
@@ -1030,14 +1043,22 @@ app.get(['/contact', '/contact/'], (req, res) => {
 });
 app.get('/robots.txt', (req, res) => res.type('text/plain').send(`User-agent: *\nAllow: /api/site\nAllow: /api/legal/\nAllow: /api/lp/\nAllow: /api/seo\nDisallow: /admin\nDisallow: /api/\nAllow: /\n\nSitemap: ${origin(req)}/sitemap.xml\n`));
 
+const SOLUTIONS_JS = fs.existsSync(path.join(config.distDir, 'assets')) ? fs.readdirSync(path.join(config.distDir, 'assets')).find(f => /^solutions-[0-9a-f]{8}\.js$/.test(f)) || '' : '';
 if (fs.existsSync(config.distDir)) {
   app.use(express.static(config.distDir, { index: false, maxAge: '1h' }));
   app.get(['/admin', '/admin/{*rest}'], (req, res) => res.sendFile(path.join(config.distDir, 'admin', 'index.html')));
   app.get('/{*rest}', (req, res) => {
     res.setHeader('Cache-Control', 'no-cache');
+    const solOn = solutionsOn(req), sol = solOn && matchSolution(req.path);
+    // Preview host: the Solutions script is added to every page (the menu links to it without a page reload).
+    const withSol = h => solOn && SOLUTIONS_JS ? h.replace('</head>', `  <script type="module" src="/assets/${SOLUTIONS_JS}"></script>\n</head>`) : h;
+    if (sol) {
+      const html = siteIndex();
+      return res.type('html').send(withSol(html.replace('<html lang="en">', `<html lang="${sol.locale.split('-')[1]}">`).replace(/<title>[\s\S]*?<\/title>\s*/, '').replace(/<meta name="description"[^>]*>\s*/, '').replace('</head>', '  ' + solutionHead(`https://${hostOf(req)}`, sol).join('\n  ') + '\n</head>')));
+    }
     const page = resolvePath(req.path);
     if (page.status === 301) return res.redirect(301, page.location + (req.url.includes('?') ? req.url.slice(req.url.indexOf('?')) : ''));
-    const html = siteIndex();
+    const html0 = siteIndex(), html = html0 && withSol(html0);
     if (page.status !== 200) return res.status(404).type('html').send(html.replace('</head>', '  <meta name="robots" content="noindex">\n</head>'));
     const lang = page.locale ? page.locale.split('-')[1] : 'en';
     res.type('html').send(html.replace('<html lang="en">', `<html lang="${lang}">`).replace(/<title>[\s\S]*?<\/title>\s*/, '').replace(/<meta name="description"[^>]*>\s*/, '').replace('</head>', '  ' + headTags(origin(req), page).join('\n  ') + '\n</head>'));

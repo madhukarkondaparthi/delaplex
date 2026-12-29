@@ -56,3 +56,13 @@ The file was renamed `store-DEowUir3.js` → `store-25294973.js` (references upd
 ## robots.txt (28 Dec 2026)
 
 `/api/site`, `/api/legal/`, `/api/lp/` and `/api/seo` are allowed so Google can render pages; all other `/api/` and `/admin` stay blocked.
+
+## Solutions section — preview host only (29 Dec 2026)
+
+A "Solutions" menu (between Insights and About) with MDM, DiAMS and WMS Lite pages, shown **only on the hosts in `SOLUTIONS_HOSTS`** (default `new.delaplex.com`). delaplex.com is unchanged: no menu item, the pages return 404, and the script is not added to its HTML.
+
+- `server/solutions.js` — host check, routes `/{region}/solutions[/{mdm|diams|wms-lite}]`, the menu entry (inserted into `navigation` in `/api/site` after translations are applied, so other menu labels keep their translations), head tags (`noindex`).
+- `server/solutions/*.html` — page bodies with their own `<style>` (taken from the supplied HTML pages; their own header/footer removed). Edit these to change the content. English only.
+- `dist/assets/solutions-<hash>.js` (source `dev/solutions.js`) — added to the page only on `SOLUTIONS_HOSTS`. On a Solutions address it hides the app's "Page not found" `<main>` and shows the page in a shadow root in its place, between the normal header and footer. It also handles in-page links, the DiAMS tabs and the forms.
+- Forms post to `/api/leads` as `contact` leads (topic e.g. "MDM — Live demo"), with the consent checkbox and honeypot the API requires.
+- To launch on delaplex.com later: set `SOLUTIONS_HOSTS=new.delaplex.com,delaplex.com,www.delaplex.com` in `shared/.env` and restart, then remove the `noindex` in `solutionHead()` and add the pages to the sitemap.
