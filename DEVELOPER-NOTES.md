@@ -66,3 +66,11 @@ A "Solutions" menu (between Insights and About) with MDM, DiAMS and WMS Lite pag
 - `dist/assets/solutions-<hash>.js` (source `dev/solutions.js`) — added to the page only on `SOLUTIONS_HOSTS`. On a Solutions address it hides the app's "Page not found" `<main>` and puts the page in its place, between the normal header and footer; it adds the region to links, scrolls the section bar links, highlights the current section, pre-selects the country and sends the form. After changing `dev/solutions.js`, copy it to `dist/assets/solutions-<first 8 of its sha256>.js` and delete the old one (the server uses the single `solutions-*.js` file it finds).
 - Forms post to `/api/leads` as `contact` leads (topic e.g. "MDM — Professional plan"; interest, count and timeline in the message), with the consent checkbox and honeypot the API requires.
 - To launch on delaplex.com later: set `SOLUTIONS_HOSTS=new.delaplex.com,delaplex.com,www.delaplex.com` in `shared/.env` and restart, then remove the `noindex` in `solutionHead()` and add the pages to the sitemap.
+
+## Hard-coded analytics (30 Dec 2026)
+
+Google Analytics 4 (`G-0HC272H264`) and Microsoft Clarity (`y8edsurmwt`) are in the `<head>` of `dist/index.html` on every public page of delaplex.com and new.delaplex.com:
+`<script async src="https://www.googletagmanager.com/gtag/js?id=G-0HC272H264">` plus `/assets/analytics-<hash>.js` (source `dev/analytics.js`), because the Content-Security-Policy allows no inline scripts. Their hosts are always allowed on public pages via `ALWAYS_ON` in `server/security.js` (the CMS and API keep the strict policy).
+- The site's cookie bar sends Google Consent Mode signals (`denied` until the visitor accepts, then `granted`), so GA sends cookieless pings first and full data after Accept. Clarity loads for every visitor.
+- Do **not** also switch GA4 or Clarity on in CMS → Tracking & analytics, or page views are counted twice.
+- When the builder ships a new `index.html`, re-add the two script lines right after `<meta charset>`.

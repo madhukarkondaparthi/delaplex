@@ -29,11 +29,18 @@ export function cspFor(extra = {}) {
     "worker-src 'self' blob:"
   ].join('; ');
 }
-/** The policy with no tracking tools (the strictest form). */
+/** The policy with no tracking tools (the strictest form): used for the CMS and the API. */
 export const CSP = cspFor();
-let liveCsp = CSP;
+/* Analytics hard-coded in dist/index.html (dev/analytics.js): Google Analytics 4 (G-0HC272H264) and Microsoft Clarity
+   (y8edsurmwt). Their hosts are always allowed on the public pages, on top of any tools switched on in the CMS. */
+const ALWAYS_ON = {
+  script: ['https://www.googletagmanager.com', 'https://www.clarity.ms', 'https://*.clarity.ms'],
+  connect: ['https://www.googletagmanager.com', 'https://*.google-analytics.com', 'https://*.analytics.google.com', 'https://stats.g.doubleclick.net', 'https://*.clarity.ms', 'https://c.bing.com']
+};
+const withAlwaysOn = (extra = {}) => Object.fromEntries(['script', 'connect', 'frame'].map(k => [k, [...new Set([...(ALWAYS_ON[k] || []), ...(extra[k] || [])])]]));
+let liveCsp = cspFor(withAlwaysOn());
 /** Called at start-up and whenever Tracking & analytics is saved. */
-export function setTrackingCsp(extra) { liveCsp = cspFor(extra); }
+export function setTrackingCsp(extra) { liveCsp = cspFor(withAlwaysOn(extra)); }
 export const currentCsp = () => liveCsp;
 
 export function securityHeaders(req, res, next) {
