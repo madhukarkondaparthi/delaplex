@@ -69,8 +69,8 @@ A "Solutions" menu (between Insights and About) with MDM, DiAMS and WMS Lite pag
 
 ## Hard-coded analytics (30 Dec 2026)
 
-Google Analytics 4 (`G-0HC272H264`) and Microsoft Clarity (`y8edsurmwt`) are in the `<head>` of `dist/index.html` on every public page of delaplex.com and new.delaplex.com:
-`<script async src="https://www.googletagmanager.com/gtag/js?id=G-0HC272H264">` plus `/assets/analytics-<hash>.js` (source `dev/analytics.js`), because the Content-Security-Policy allows no inline scripts. Their hosts are always allowed on public pages via `ALWAYS_ON` in `server/security.js` (the CMS and API keep the strict policy).
+Google Analytics 4 (`G-0HC272H264`) and Microsoft Clarity (`y8edsurmwt`) are pasted inline, exactly as supplied, at the top of `<head>` in `dist/index.html` (every public page of delaplex.com and new.delaplex.com).
+- The Content-Security-Policy allows no inline scripts, so `ALWAYS_ON.script` in `server/security.js` allows **these two snippets by their SHA-256 hash**, plus the Google and Clarity hosts. If any character inside either `<script>…</script>` changes (even spaces or line endings), recompute the hash: `printf '%s' "<exact script text>" | openssl dgst -sha256 -binary | base64`. `.gitattributes` keeps `dist/index.html` on LF line endings for this reason.
 - The site's cookie bar sends Google Consent Mode signals (`denied` until the visitor accepts, then `granted`), so GA sends cookieless pings first and full data after Accept. Clarity loads for every visitor.
 - Do **not** also switch GA4 or Clarity on in CMS → Tracking & analytics, or page views are counted twice.
-- When the builder ships a new `index.html`, re-add the two script lines right after `<meta charset>`.
+- When the builder ships a new `index.html`, paste the two snippets back right after `<meta charset>`, unchanged.

@@ -1,0 +1,2 @@
+# The inline analytics snippets in dist/index.html are allowed by CSP hash (server/security.js): keep LF line endings.
+dist/index.html text eol=lf
